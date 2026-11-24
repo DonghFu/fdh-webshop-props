@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 1546,
+  "skills": [
+    "Search with concise queries using key attributes like 'women's blazer orange medium' to avoid irrelevant results.",
+    "When a search returns unrelated items, click 'back to search' and refine the query rather than paging through irrelevant results.",
+    "On a product page, select the required color (e.g., orange) and size (e.g., medium) before purchasing to ensure the item matches the request.",
+    "Verify product details (material, closure, sleeve length) by clicking 'Description' or 'Features' before buying, as titles may be misleading.",
+    "Avoid clicking on products that clearly don't match the category (e.g., jeans, t-shirts) even if they appear in search results.",
+    "If the target product is not found after a few searches, try a different query formulation rather than repeating the same search."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 1082,
+  "skills": [
+    "Search with concise queries like 'men's long sleeve t-shirt' to avoid irrelevant results; verbose queries return the same generic list.",
+    "Before clicking a product, verify its title explicitly states long sleeve and men's; short-sleeve or women's items (e.g., HAUKLIE polo) are common traps.",
+    "On a product page, check the available color options; if 'fish' is not listed, immediately go back to search instead of clicking unavailable colors.",
+    "Use product detail pages to confirm size availability; select 'xx-large' only if it appears in the size options, otherwise skip the item.",
+    "When search results show no matching color or size, paginate through all pages (e.g., Next >) rather than repeating the same search query.",
+    "If a product page lacks the required color, return to search and refine with a different query, but avoid adding price constraints that may filter out valid items."
+  ]
+}

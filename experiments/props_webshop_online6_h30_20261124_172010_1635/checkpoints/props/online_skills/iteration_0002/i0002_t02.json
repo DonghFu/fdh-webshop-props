@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 2162,
+  "skills": [
+    "Start with a targeted search query that includes all required attributes (e.g., 'quick release, hands free iphone accessories, wireless charging, color: vent kit, style: windshield') to surface relevant products.",
+    "From search results, identify the product whose title explicitly matches the required style (e.g., 'Windshield Kit') and price under the limit; click on that product's ASIN.",
+    "On the product page, verify the price and that the product title confirms the required style and compatibility before purchasing.",
+    "If the product page shows option buttons like 'vent kit' or 'windshield kit', click the specific option matching the required color/style before buying.",
+    "Avoid buying immediately if the product page does not show the exact required color option (e.g., 'vent kit')—select it first to ensure attribute match.",
+    "Use the search results list to filter out irrelevant items by checking titles and prices, focusing only on products that clearly meet all stated constraints."
+  ]
+}

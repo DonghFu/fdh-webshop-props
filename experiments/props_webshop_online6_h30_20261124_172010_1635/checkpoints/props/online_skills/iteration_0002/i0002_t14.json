@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 1759,
+  "skills": [
+    "Search with all key attributes (twin size, eco friendly, solid wood, bedframes) in one query to surface relevant results.",
+    "Scan result titles for explicit material and eco-friendly claims; prioritize items stating 'Solid Wood' and 'Eco-Friendly' together.",
+    "Ignore unrelated products (e.g., nightstands, blankets, baskets) even if they mention wood or eco-friendly; focus on bedframes.",
+    "Click on a product whose title directly matches all required attributes before considering alternatives.",
+    "On the product page, verify the title confirms twin size, solid wood, and eco-friendly before purchasing.",
+    "Proceed to 'Buy Now' once the selected product's title explicitly satisfies all task requirements."
+  ]
+}

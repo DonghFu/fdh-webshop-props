@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 769,
+  "skills": [
+    "Search with concise keywords like 'hdmi cable black braided 20-pack' to surface relevant products, avoiding overly long queries that return irrelevant results.",
+    "Before clicking a product, verify its title explicitly states the required pack size (e.g., '20-pack'); a 3-pack or 1-pack does not satisfy the size requirement.",
+    "When on a product page, use the available size and color filter options (e.g., '20-pack', 'black braided') to select the exact variant; clicking 'Buy Now' without selecting the correct option leads to a wrong purchase.",
+    "If a product page shows size options like '25 feet' or '50 feet' instead of pack sizes, it does not match the requested '20-pack' and should be abandoned for a better candidate.",
+    "Avoid repeatedly clicking the same filter option (e.g., '20-pack') when the observation does not change; instead, return to search or explore other products to find a match.",
+    "Confirm the product's attributes (gold plated, high speed, heavy duty) are present in the title or description before purchasing; partial matches like 'braided' alone are insufficient."
+  ]
+}

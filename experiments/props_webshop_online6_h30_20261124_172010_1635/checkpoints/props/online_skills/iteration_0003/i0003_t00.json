@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 5176,
+  "skills": [
+    "Search with concise queries including key attributes like color and size to surface relevant products.",
+    "Click on a product from search results to inspect its available size and color options before purchasing.",
+    "Select the exact size (10.5) and color (l.brown2060) from the product page options to match requirements.",
+    "Verify the product's price range is below the specified maximum before proceeding to buy.",
+    "Avoid clicking 'Buy Now' without confirming the correct size and color are selected, as this reduces reward.",
+    "If the desired color option is not visible, check other product listings rather than repeatedly clicking unavailable options."
+  ]
+}

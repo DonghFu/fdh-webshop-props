@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 5250,
+  "skills": [
+    "Search with concise product keywords; avoid overloading query with every attribute as it returns generic results.",
+    "Before buying, verify the product page offers the exact required color (e.g., a2-green) and size (3x-large) as selectable options.",
+    "Do not assume a product matches all criteria from its title alone; check the available color and size lists on the detail page.",
+    "If the required color or size is not listed on the product page, abandon that item and search for another candidate.",
+    "Avoid repeatedly clicking the same unavailable option; instead, return to search and refine the query with different terms.",
+    "Use the search results list to filter out items that are clearly for the wrong gender or category before clicking."
+  ]
+}

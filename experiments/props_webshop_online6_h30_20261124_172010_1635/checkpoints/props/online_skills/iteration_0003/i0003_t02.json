@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 6028,
+  "skills": [
+    "Use search queries with only essential keywords like 'women tops' to get relevant results; overly long queries return irrelevant items.",
+    "Before buying, open the product page and verify the item is a top/tee/blouse with short or long sleeve; do not buy dresses or tank tops.",
+    "On a product page, select the exact required size (x-large) and color (c2-green) from the available options before purchasing.",
+    "If search results show no matching color/size, click on a promising women's top to access its option filters rather than paging through irrelevant results.",
+    "Avoid clicking on men's items or unrelated products (e.g., pajamas, jackets) even if they appear in results; they waste steps.",
+    "When a product page lists the required color and size, confirm the price is under $30 and then click 'Buy Now' to complete the purchase."
+  ]
+}

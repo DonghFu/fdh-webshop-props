@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 4446,
+  "skills": [
+    "Search with concise attribute terms; long queries return generic results, so use key terms like 'cotton spandex classic fit short sleeve' and inspect listings.",
+    "Click product listings that match most criteria, then verify exact color and size options on the product page before purchasing.",
+    "On product pages, select the exact required color and size from the available options; clicking unavailable options wastes steps.",
+    "If the first product lacks required options, return to search and try other listings rather than repeatedly clicking the same item.",
+    "Check price ranges on listings; products with ranges above the limit may still have qualifying variants, so inspect details.",
+    "Use 'Buy Now' only after confirming the selected color and size match the task; premature purchases yield low rewards."
+  ]
+}

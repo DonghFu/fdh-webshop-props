@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 4839,
+  "skills": [
+    "Use a concise search query with only the most distinctive product terms (e.g., 'women oxfords beige') to avoid irrelevant results from over-specifying.",
+    "When search results show unrelated items, refine the query by removing non-essential attributes rather than paging through many results.",
+    "Before purchasing, verify the product page offers the exact required size (6.5) and color (beige); if not listed, abandon that item.",
+    "Click on a product only if its title and price clearly match the target; avoid clicking items with mismatched type or price range.",
+    "If a product page lacks the required size or color options, return to search immediately instead of selecting available alternatives.",
+    "Do not purchase a product unless its page explicitly confirms all required attributes; buying a mismatched item yields near-zero reward."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 1695,
+  "skills": [
+    "Search with concise terms like 'men's loafers slip-ons' to surface relevant results; avoid overloading query with all attributes.",
+    "On product page, click the exact size (e.g., '10.5') and color (e.g., 'black') options before purchasing to ensure correct variant.",
+    "Verify price range shown on product page is under the budget; if range exceeds limit, skip that item.",
+    "Check product title and description for 'rubber outsole' and 'rubber sole' before buying; don't assume from name alone.",
+    "Avoid buying without selecting size/color; incomplete options reduce reward even if product seems right.",
+    "If a product lacks explicit rubber outsole confirmation, search for alternatives or inspect features section before purchase."
+  ]
+}

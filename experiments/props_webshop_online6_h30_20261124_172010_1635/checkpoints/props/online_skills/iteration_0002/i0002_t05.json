@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 1096,
+  "skills": [
+    "Search with concise queries using key attributes like 'loose fit short sleeve polyester spandex' to surface relevant women's tops; avoid overloading with every detail.",
+    "When a search returns many irrelevant items, click on a promising product (e.g., B09NPML43M) to open its detail page and inspect available color/size options.",
+    "On the product page, explicitly click the required color (e.g., 'a6-red') and size (e.g., 'x-large') before purchasing; verify the selected options appear in the feedback.",
+    "Do not click 'Buy Now' without first selecting the exact color and size; purchasing with default or wrong options (e.g., 'xx-large') reduces the score.",
+    "If the product page shows the needed color and size options, select them sequentially and confirm the state updates before proceeding to buy.",
+    "Avoid repeatedly re-searching or clicking 'back to search' when a candidate product is already open; instead, use the visible filters to finalize the correct variant."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 847,
+  "skills": [
+    "Search with concise queries; long queries return irrelevant results.",
+    "Open a product listing to inspect its size and color options before buying.",
+    "Only click 'Buy Now' after confirming the exact size and color are available and selected.",
+    "If the required size or color is not listed, abandon that product and search for another.",
+    "Avoid repeating the same click when the observation does not change; instead, go back and refine the search.",
+    "Verify price and attributes from the product page, not just the search snippet."
+  ]
+}

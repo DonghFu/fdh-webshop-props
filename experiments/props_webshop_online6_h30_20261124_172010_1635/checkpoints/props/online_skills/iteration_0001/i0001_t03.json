@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 2634,
+  "skills": [
+    "Search with concise product keywords like 'men's gym shorts drawstring' to surface relevant items, then verify details on the product page.",
+    "Before buying, open the product description to confirm required attributes (drawstring, elastic waist, color, size) are actually present.",
+    "Match the requested size exactly (e.g., size 34) using the size chart in the description; do not assume a generic size like 3x-large is equivalent.",
+    "Select the correct color option (e.g., black green) from the available color choices on the product page before purchasing.",
+    "Avoid buying a product solely based on title and price; verify all specifications in the description to prevent mismatches.",
+    "If the product page lacks the required size or color, return to search and try a different item instead of forcing a purchase."
+  ]
+}

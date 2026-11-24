@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 1672,
+  "skills": [
+    "Search with concise queries including all required attributes (e.g., 'light blue polyester spandex dress large') to get relevant results.",
+    "Before clicking a product, verify from the search listing that it is a dress, matches the required color and size, and is under the price limit.",
+    "On a product page, select the exact size (e.g., 'large') and color (e.g., 'light blue') from the available options before purchasing.",
+    "Avoid clicking 'Buy Now' without confirming the product's material, color, size, and price meet all criteria; unverified purchases yield low scores.",
+    "If search results are irrelevant, refine the query rather than paging through many results; repeated 'Next >' clicks waste steps.",
+    "Use 'Back to Search' to reset filters and try a new query when stuck on a product page that doesn't match the target."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 2577,
+  "skills": [
+    "Search with concise query including brand, color, and key attributes; avoid overly long queries that may not match.",
+    "Click on the most relevant product from search results to view its detail page and available options.",
+    "On the product page, explicitly select the required size (e.g., 3x) and color (e.g., nautica red) before purchasing.",
+    "Verify product details such as material, fit, and price range from the listing before proceeding to buy.",
+    "Avoid clicking 'Buy Now' without selecting the correct size and color options, as this leads to incomplete purchases.",
+    "If initial search results are irrelevant, refine the search query rather than repeatedly clicking the same product."
+  ]
+}

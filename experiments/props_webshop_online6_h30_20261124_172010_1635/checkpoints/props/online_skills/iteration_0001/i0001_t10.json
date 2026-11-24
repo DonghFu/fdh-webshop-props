@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 5289,
+  "skills": [
+    "Search with concise queries like 'men's polos short sleeve button closure yellow under 20' to surface relevant items; avoid overly long or malformed queries that return irrelevant results.",
+    "When a product page shows color options, only click a color if it is explicitly listed; if 'yellow' is not available, do not attempt to click it repeatedly—return to search instead.",
+    "Before purchasing, verify the product title and description match all required attributes (men's, polo, short sleeve, button closure, yellow) and that the price is under $20; do not assume from partial info.",
+    "If search results pages contain no matching items, do not keep paging through all 50 results; instead, refine the search query or return to search to try different terms.",
+    "Avoid clicking on products that clearly do not match (e.g., women's items, long sleeve, non-polo) even if they are cheap; focus only on candidates that meet the core criteria.",
+    "When a product page lacks the required color option, do not click other colors or 'Buy Now' without selecting the correct color; instead, go back to search and look for a different product."
+  ]
+}

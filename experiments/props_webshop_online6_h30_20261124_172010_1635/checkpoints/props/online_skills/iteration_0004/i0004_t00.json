@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 5445,
+  "skills": [
+    "Search with concise query including key attributes like 'faux fur', 'navy', 'x-large', and 'under 80' to surface relevant products.",
+    "From search results, identify the product whose title explicitly mentions faux fur, long sleeve, and winter warmth, and whose price range is under $80.",
+    "Click on the candidate product to open its detail page and verify available color and size options.",
+    "On the product page, explicitly click the 'navy' color option and the 'x-large' size option before purchasing to ensure the correct variant is selected.",
+    "Do not click 'Buy Now' until both color and size are confirmed as selected; otherwise, the purchase may default to unspecified options.",
+    "If the product page shows the required color and size as available options, select them and then proceed to buy to maximize reward."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 13,
+    "worker_seed": 1013,
+    "goal_index": 423
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "95cab08426a96556f7758403c189968d814a11ed9aa34f4e570de97173345d66",
+  "rules": [
+    "Do not paste the entire task sentence into search; use a short query with core terms like women, hoodies/sweatshirts, navy blue, and xx-large. Repeating the full requirement returned the same irrelevant 50 results.",
+    "Search snippets are not enough: click every plausible product and open its Description/Features before deciding. Verify care instructions, gender, and options on the product page itself.",
+    "On the product page, confirm the listing actually offers color navy blue and size xx-large; if those options are absent, or the item is unisex/men's rather than explicitly women's, reject it.",
+    "Check the Description for care text: it must include machine wash cold and tumble dry, and must not say 'Do not dry clean' when dry cleaning is required. A product with 'Do not dry clean' fails.",
+    "Verify the final price on the product page is below $60.00; reject any item whose displayed price range is not entirely under $60, and do not rely only on the search-result price.",
+    "If a page and its next pages have no match, click 'Back to Search' and issue a new refined search; avoid repeating Next/Prev loops. Always output exactly one complete <action>...</action> command."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

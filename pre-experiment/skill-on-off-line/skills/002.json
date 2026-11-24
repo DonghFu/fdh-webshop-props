@@ -1,0 +1,18 @@
+{
+  "task": {
+    "task_id": 2,
+    "worker_seed": 1002,
+    "goal_index": 22
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "82b6cab444b627e39db3ec457dbf18534ad4033e8c848a11ff6fc05a3619ef8d",
+  "rules": [
+    "Start with a targeted query: search[men's dress shirt cotton spandex classic fit short sleeve] and add 'mint spring medium' only after confirming the core category; avoid copying the full task sentence as the query.",
+    "Use result titles only to shortlist; opening a product is required to verify material, fit, sleeve, color, size, and price before choosing.",
+    "On a product page, always click the exact 'mint spring' color option and 'medium' size option if listed; if they are absent or the item is not a dress shirt, go back and continue searching.",
+    "If page 1 shows only t-shirts, polos, cargo pants, or women's items, refine the query with precise terms such as 'men's dress shirt cotton spandex classic fit' instead of advancing pages.",
+    "Repeating the same query or toggling Next/Prev without changing terms is wasted recovery; when stuck, return to Search and alter keywords or drop noisy attributes.",
+    "Emit only complete actions in <action>...</action> format such as search[...] or click[...]; partial prose actions cause invalid turns and stall the task."
+  ]
+}

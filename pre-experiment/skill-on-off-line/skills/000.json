@@ -1,0 +1,18 @@
+{
+  "task": {
+    "task_id": 0,
+    "worker_seed": 1000,
+    "goal_index": 319
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "d9f68408b9c7d8c13f66cc1f11a65faf3429e8498d94d3f83824d752da8b2264",
+  "rules": [
+    "Start with a short query using core terms (e.g., men's dress shirt short sleeve cotton spandex); if all-attribute searches return the same irrelevant page, refine rather than page through 50 results.",
+    "A promising search title is only a candidate; open it and verify it is a machine-washable men's dress shirt with cotton spandex, classic fit, short sleeve, patina green, and X-large.",
+    "On the product page, explicitly check the color and size option lists; if patina green or X-large is not offered, do not buy — return to search.",
+    "Check the actual product-page price for the selected color/size is below $60.00; search-result price ranges or listed prices are insufficient.",
+    "If no candidate on a page matches, don't click Next repeatedly; use click[back to search] to return to Search and try a different or shorter query.",
+    "Always emit the entire action as a single valid <action>...</action> string; truncated or malformed actions waste turns and fail."
+  ]
+}

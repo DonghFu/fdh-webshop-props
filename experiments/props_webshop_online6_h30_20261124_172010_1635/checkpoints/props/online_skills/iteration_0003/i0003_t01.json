@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 4863,
+  "skills": [
+    "Use the search bar with a concise query including key attributes like 'loose fit women's tops' and 'a1-wine' to get relevant results.",
+    "After searching, click on a product that appears to match the color and price criteria to open its detail page.",
+    "On the product detail page, verify the exact color and size options are available before purchasing; do not assume from the title alone.",
+    "If the product page shows a color filter list, click the exact color option (e.g., 'a1-wine red') to ensure the correct variant is selected.",
+    "Do not click 'Buy Now' without confirming the product has the required sleeve length and size; check the description or features section.",
+    "Avoid repeatedly clicking the same product or filter without progress; if results don't match, refine the search query or use filters systematically."
+  ]
+}

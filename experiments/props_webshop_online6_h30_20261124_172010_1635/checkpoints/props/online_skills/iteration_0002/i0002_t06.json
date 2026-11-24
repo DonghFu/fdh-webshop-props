@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 4946,
+  "skills": [
+    "Search with concise queries like 'd1-hot pink small under 30' to surface relevant items; verbose queries return irrelevant results.",
+    "When a product page shows size and color options, click the exact required values (e.g., 'd1-hot pink', 'small') before buying to ensure correct selection.",
+    "Avoid clicking products whose titles indicate wrong category (e.g., men's, pajamas, swimwear) even if price is low; verify women's tops/tees/blouses.",
+    "If search results lack matches, use 'next >' to browse pages rather than repeating the same search or returning to search repeatedly.",
+    "Before purchasing, confirm the product page lists the required color and size options; if absent, the item does not match and should be skipped.",
+    "Buy only after selecting the required color and size; buying without explicit selection yields lower reward (0.67 vs 0.83)."
+  ]
+}

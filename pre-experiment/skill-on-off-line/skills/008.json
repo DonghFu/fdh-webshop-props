@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 8,
+    "worker_seed": 1008,
+    "goal_index": 454
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "8b023c87ca0aed7f5f92ce46137f94ac75f7322ec0cd12f7e3df5d62cf48fcce",
+  "rules": [
+    "Do not paste the full task sentence into search; issue a short query with the most selective terms, e.g., <action>search[royal blue shirt 4T women]</action>, then inspect the results.",
+    "Never decide from a search listing alone; click the product ID to open the item and verify machine wash cold, polyester heathers, cotton heather, needle sleeve, classic fit, color royal blue, fit women, size 4T, and price under $30.",
+    "On the product page, before buying, select and verify the exact options: color Royal Blue, size 4T, and fit type Women; if any requested option is missing or unavailable, do not purchase.",
+    "Reject or do not select any item whose price is a range that includes $30 or above; the final selected variant must be lower than $30.00.",
+    "If several pages show no match, recover with <action>click[back to search]</action>, then run a new narrower search rather than cycling Next/Prev through the same generic results.",
+    "Always emit exactly one well-formed admissible action inside <action>...</action> (e.g., <action>search[...]</action> or <action>click[...]</action>); never output raw reasoning, bare words, or a partial action tag."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

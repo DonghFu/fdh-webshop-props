@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 1268,
+  "skills": [
+    "Use search queries with only key attributes like color and size to get relevant results; overly long queries return irrelevant items.",
+    "When a product page shows size and color options, explicitly click the required size (e.g., medium) and color (e.g., c2-wine) before buying; do not assume defaults.",
+    "Avoid buying a product if its listed color options do not include the exact required color code; selecting a similar color like a1-wine red leads to incorrect purchases.",
+    "If search results contain many irrelevant items, refine the query by removing extra terms and focusing on the specific color and size codes.",
+    "Before clicking buy now, verify the product's available color and size options match the task requirements; otherwise, continue searching.",
+    "Do not repeatedly click the same color option if it does not change the result; instead, return to search and try a different query."
+  ]
+}

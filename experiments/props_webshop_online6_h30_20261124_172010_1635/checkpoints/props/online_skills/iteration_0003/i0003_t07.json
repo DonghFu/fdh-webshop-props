@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 5704,
+  "skills": [
+    "Start by searching with a query that includes all required attributes and price constraint, e.g., 'screen protectors tempered glass glass screen under 30 dollars'",
+    "From search results, identify products whose titles explicitly mention 'tempered glass' and 'screen protector' and have a listed price below the maximum",
+    "Click on the first product that clearly matches all criteria to view its detailed page",
+    "On the product page, verify the price is below the limit and the title confirms the required material",
+    "If the product meets all requirements, proceed directly to click 'buy now' to complete the purchase",
+    "Avoid products that are cases, stands, or replacement parts even if they mention tempered glass, as they are not screen protectors"
+  ]
+}

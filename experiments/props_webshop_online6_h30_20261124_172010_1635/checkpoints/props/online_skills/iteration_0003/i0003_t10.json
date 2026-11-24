@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 1628,
+  "skills": [
+    "Use a focused search query with only the most distinctive required terms (e.g., 'baby blue dress shirt') to avoid irrelevant results from over-specifying.",
+    "Before clicking 'Buy Now', verify the product page shows the exact required attributes (size, color, fit type, material) and that the price is under the limit.",
+    "If a product page lists options like size or color, click the specific required option (e.g., 'xx-large', 'baby blue') to ensure the selection matches the goal.",
+    "Avoid purchasing a product based on its title alone; check the product detail page for all required attributes, as titles can be misleading.",
+    "If search results are irrelevant, refine the query by removing conflicting or overly specific terms (e.g., 'women' with 'men's') rather than repeatedly paging through results.",
+    "When a product page shows options, select the required size and color before buying; otherwise, the purchase may not match the target."
+  ]
+}

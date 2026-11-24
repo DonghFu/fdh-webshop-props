@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 15,
+    "worker_seed": 1015,
+    "goal_index": 258
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "bc211fa29c1b440d3fc853b34836144ec223eeea3ba9ab8e13cb9e9a6f41d8af",
+  "rules": [
+    "Use a focused search query with the key product terms (e.g., women's short sleeve loose top polyester spandex) instead of repeating the full instruction; if results are irrelevant, return to Search and refine the query.",
+    "Before any purchase, open the product page and check Description/Features for fit (loose), sleeve length (short), fabric (polyester spandex), care (hand wash), and target audience (teen girls).",
+    "Before clicking Buy Now, confirm the item has both required options selected: color b16-black and size 3x-large; selecting only one or none yields an incomplete purchase.",
+    "B09NPML43M is only a candidate because it lists b16-black and 3x-large; verify it also matches all style/material requirements and is under $30 before committing.",
+    "Emit only complete, valid actions such as <action>click[b09npml43m]</action>; if a malformed action occurs, recover by immediately issuing the same intended action in the exact valid format.",
+    "When paginating only shows men's or unrelated products, stop clicking Next/Prev; go Back to Search, use more specific terms, then inspect the most plausible women's top."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

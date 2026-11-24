@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 3789,
+  "skills": [
+    "Search with concise query including key attributes like 'bottle green men's pants relaxed fit' to surface relevant items.",
+    "Before buying, verify the product page explicitly lists the required color (bottle green) and size (48w x 32l) as selectable options.",
+    "Do not assume a product matches all criteria from the search snippet; open the item to inspect its available options and details.",
+    "If the product page shows the needed color and size options, click those specific options before proceeding to purchase.",
+    "Avoid clicking 'Buy Now' without selecting the required color and size; doing so results in an incomplete purchase.",
+    "If search results are irrelevant, refine the query with more specific terms rather than repeating the same search."
+  ]
+}

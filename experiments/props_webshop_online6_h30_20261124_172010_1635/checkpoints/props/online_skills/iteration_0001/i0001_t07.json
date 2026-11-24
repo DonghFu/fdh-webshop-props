@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 2106,
+  "skills": [
+    "Search with a concise query including key attributes like 'pale coral' and 'x-large' to surface relevant items.",
+    "Click the top matching product from search results to open its detail page.",
+    "On the product page, explicitly select the required size (x-large) and color (pale coral) before purchasing.",
+    "Verify the product's price range is below the specified upper limit before buying.",
+    "Avoid buying without confirming all required options are selected; incomplete selections reduce reward.",
+    "If the product page shows options, click each required option (size, color) individually to ensure they are set."
+  ]
+}

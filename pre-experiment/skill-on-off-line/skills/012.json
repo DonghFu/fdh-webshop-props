@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 12,
+    "worker_seed": 1012,
+    "goal_index": 444
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "4ff2ff6779ac1552065c54bdb84620a343e4bdfd891c755b0de424cb584e2f6f",
+  "rules": [
+    "Use a concise search query with core terms (e.g., women's sweaters relaxed fit long sleeve) instead of verbose full sentences; then evaluate the returned list, ignoring men's items and non-sweaters.",
+    "Do not trust search-result titles alone for color/fit; click the ASIN to open its option page and check that 'medium' appears in size options and 'lilac' appears in color options.",
+    "If a product's option page lacks lilac in its color list (e.g., B09QT2369P, B09KRLGSC5), it does not meet the requirement; click Back to Search and examine another result.",
+    "Before clicking Buy Now, always explicitly click the required size 'medium' and color 'lilac' on the product page; never purchase with empty options {} or assume the default selection is correct.",
+    "If an action is malformed or the observation does not change, recover by emitting one complete valid action with exact tags, such as <action>click[back to search]</action>, never a partial or unformatted string.",
+    "Qualified candidate: B07DKGJR74 appears to offer lilac and medium options, but verify its product details and explicitly select both options before purchase; if those options cannot both be selected, continue searching."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

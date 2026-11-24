@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 4809,
+  "skills": [
+    "Use a concise search query with only the most distinctive product terms (e.g., 'tuxedo shirt') to avoid irrelevant results; overly long queries return generic items.",
+    "When search results show no matching product on the first page, click 'next >' to browse subsequent pages before returning to search.",
+    "Before purchasing, open the product page and verify all required attributes (color, size, fit, material) are available as selectable options; do not assume from the title alone.",
+    "If a product page lacks the exact required color or size options, click 'back to search' rather than buying a mismatched variant.",
+    "Avoid clicking 'buy now' on a product whose title or options do not explicitly match the requested color and fit; this yields low reward.",
+    "After a failed search, refine the query by removing price and size constraints, as these are often handled by filters on the product page."
+  ]
+}

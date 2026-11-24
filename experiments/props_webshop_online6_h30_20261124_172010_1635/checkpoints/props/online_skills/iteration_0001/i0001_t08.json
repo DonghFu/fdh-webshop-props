@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 3102,
+  "skills": [
+    "Search with concise query terms like 'men's long sleeve t-shirt slate 3x-large' to surface relevant products; avoid overloading with price and wash details.",
+    "When a product page shows color and size options, click the exact required option (e.g., 'slate', '3x-large big') before buying; verify the selection is reflected in the page state.",
+    "If a clicked option does not change the displayed selection, do not repeat it; instead, return to search and try a different product or refine the query.",
+    "Before purchasing, confirm the product title and options match all requirements (long sleeve, slate, 3x-large big) and price is under $70; do not assume from a price range alone.",
+    "Avoid clicking 'Buy Now' when the product page still shows unselected or incorrect options (e.g., color not set); incomplete selections reduce reward.",
+    "If search results contain irrelevant items (e.g., short sleeve, women's, or wrong size), do not browse multiple pages; go back and issue a more specific search."
+  ]
+}

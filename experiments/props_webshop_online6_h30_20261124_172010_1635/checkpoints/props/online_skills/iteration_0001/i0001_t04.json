@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 3998,
+  "skills": [
+    "Use a concise search query with only the most distinctive terms (e.g., 'men t-shirt white xx-large') to avoid irrelevant results; long queries with many attributes return generic items.",
+    "Before buying, open the product page and verify all required attributes (color, size, fit type, material, sleeve type) are available as selectable options; do not assume a product matches from the title alone.",
+    "If the product page lacks the required color or size options (e.g., no white or xx-large), do not click 'Buy Now'; instead, go back to search and refine the query.",
+    "Avoid clicking 'Buy Now' without selecting the exact required options (color, size); purchasing with default or wrong options yields zero reward.",
+    "When search results show no matching items, use filters like 'fit type' and 'size' on a product page to narrow down, but only proceed if the exact required attributes are present.",
+    "Do not repeatedly click 'Next >' through many pages; if the first few pages lack matches, revise the search query with more specific terms like 'heather' or 'needle sleeve' to find the target product."
+  ]
+}

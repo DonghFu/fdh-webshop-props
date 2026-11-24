@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 3877,
+  "skills": [
+    "Start with a targeted search query that includes all key attributes: mid century, vanity, 3-light, glass shade, and price under 240.",
+    "When viewing a product page, check the available size options and click the specific size (e.g., '3-light') to select the correct variant before purchasing.",
+    "Do not purchase a product based solely on its title; verify the selected size option matches the required 3-light configuration.",
+    "If a product page shows multiple size options, clicking the desired size is necessary to update the selection; repeated clicks on the same option do not change the state.",
+    "Avoid buying a product that is 5-light when the task requires 3-light, even if the price is under the limit; check the light count in the title and options.",
+    "After selecting the correct size option on a product page, proceed to click 'Buy Now' to complete the purchase with the correct configuration."
+  ]
+}

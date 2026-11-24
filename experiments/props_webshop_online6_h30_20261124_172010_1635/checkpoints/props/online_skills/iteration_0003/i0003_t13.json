@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 2518,
+  "skills": [
+    "Search with concise queries focusing on key attributes like 'men's loafers slip-on rubber outsole' to surface relevant candidates; avoid overloading the query with color codes and price limits that may not filter effectively.",
+    "When a product page shows size and color options, click the exact required size (e.g., '11') and color (e.g., '1877blue') before purchasing; selecting only a generic color like 'blue' or no options leads to incorrect matches.",
+    "Verify product features by clicking 'Features' to confirm slip-resistant and rubber outsole attributes before buying; relying on titles alone can mislead.",
+    "If search results show irrelevant items (e.g., women's shoes, socks), return to search and refine the query rather than clicking through pages of unrelated products.",
+    "Avoid purchasing a product without confirming all required attributes (color, size, price) are selected; buying with missing options yields low scores.",
+    "Use the product page's option list to match exact color codes (e.g., '1877blue') and sizes; generic labels like 'blue' may not correspond to the target variant."
+  ]
+}

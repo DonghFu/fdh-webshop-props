@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 5852,
+  "skills": [
+    "Use the product page's size and color filter options to select the exact required dimensions and colors before purchasing.",
+    "When a search query returns irrelevant items, refine it by using only the most specific attribute terms (e.g., 'area rug') rather than long descriptive phrases.",
+    "Before clicking 'Buy Now', verify that the selected product's size and color options match the task requirements exactly.",
+    "Avoid clicking on products that are not furniture sets (e.g., rugs, backdrops, plants) even if they match some criteria like price or size.",
+    "If the first search results do not match, use the 'Back to Search' action to return and try a different query instead of repeatedly paging through irrelevant results.",
+    "When a product page shows multiple size options, select the one that exactly matches the required dimensions before proceeding to purchase."
+  ]
+}

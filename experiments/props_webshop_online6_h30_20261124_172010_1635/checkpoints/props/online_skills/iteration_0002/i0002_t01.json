@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 2893,
+  "skills": [
+    "Search with a concise query including key attributes like 'cotton spandex', 'classic fit', 'short sleeve', 'deep anchor heather', 'medium', and '<40' to surface the target product.",
+    "When a search result list appears, identify the most relevant product by matching its title and price range to the required attributes; click on that product to inspect its options.",
+    "On the product page, select the required size (e.g., 'medium') and color (e.g., 'deep anchor heather') by clicking those specific options before purchasing.",
+    "Avoid clicking 'Buy Now' without first selecting the required size and color; doing so results in a lower reward because the purchase lacks the specified options.",
+    "If the product description confirms the material and fit (e.g., cotton with stretch for classic fit), proceed to purchase; otherwise, return to search to find a better match.",
+    "Do not repeatedly click the same product or navigate back and forth without progress; instead, after confirming the product matches, select options and buy to complete the task efficiently."
+  ]
+}

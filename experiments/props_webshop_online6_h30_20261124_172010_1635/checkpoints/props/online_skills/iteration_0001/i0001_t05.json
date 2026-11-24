@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 4872,
+  "skills": [
+    "Search with concise product-type terms like 'men's suits & sport coats' rather than full attribute lists to avoid irrelevant results.",
+    "When search results show unrelated items (e.g., t-shirts, pants), do not click 'next' repeatedly; instead, refine the query or use filters.",
+    "Before buying, verify the product title matches the required category (suit/sport coat) and all attributes (sleeve, color, size) from the product page.",
+    "Use the color and size filter options on a product page to select the exact required values (e.g., '158- black', 'xx-large') before purchasing.",
+    "Avoid purchasing items that only partially match (e.g., correct color but wrong category) as this yields low reward.",
+    "If a search returns no relevant items, try a different query with fewer or more specific terms rather than looping through pages."
+  ]
+}

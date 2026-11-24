@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 885,
+  "skills": [
+    "Search with broad terms like 'men's loafers slip-on' to surface candidate products, then inspect each product page for exact attributes.",
+    "On a product page, verify that the required size (e.g., 14) and color (e.g., l.brown2060) are listed as clickable options before purchasing; if absent, return to search and try another product.",
+    "Do not click 'Buy Now' without first selecting the exact size and color options; buying with default or unselected options yields low reward.",
+    "If a product page lacks the required size or color, abandon it and search for another product rather than repeatedly clicking unavailable options.",
+    "Use search queries that include the specific color and size to filter results, but be prepared to browse multiple product pages to find a match.",
+    "When a product page shows the required size and color options, click them to select before proceeding to purchase to maximize reward."
+  ]
+}

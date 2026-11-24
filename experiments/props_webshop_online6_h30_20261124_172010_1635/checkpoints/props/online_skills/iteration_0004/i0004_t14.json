@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 1192,
+  "skills": [
+    "Search with only the core product term (e.g., 'wasabi peas') to avoid irrelevant results from over-specifying dietary attributes.",
+    "When search results show unrelated items, click 'next >' to browse more pages instead of repeatedly returning to search.",
+    "Before clicking a product, verify its title explicitly matches the required product type (e.g., 'wasabi peas') and size (e.g., '0.8 ounce (pack of 20)').",
+    "If a product page lacks the required flavor/size options, click 'back to search' to continue looking rather than selecting an incorrect variant.",
+    "Avoid clicking products whose titles clearly indicate a different category (e.g., protein shakes, bars, or sauces) even if they share some dietary labels.",
+    "Use the price shown in search results to quickly filter out items exceeding the budget before opening the product page."
+  ]
+}

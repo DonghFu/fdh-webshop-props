@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 1072,
+  "skills": [
+    "Search with concise queries focusing on key attributes like 'dress shirt cotton spandex classic fit short sleeve' to avoid irrelevant results.",
+    "Before buying, verify the product title and description match all required attributes (e.g., dress shirt, cotton spandex, classic fit, short sleeve, color, size).",
+    "Do not assume a product meets criteria based on partial matches; check the product page for exact color and size options before purchasing.",
+    "If search results show unrelated items (e.g., polo shirts, t-shirts), refine the search or browse more pages instead of clicking the first result.",
+    "Use the product page's 'Description' or 'Features' sections to confirm material and fit details before clicking 'Buy Now'.",
+    "Avoid buying a product if its title lacks key terms like 'dress shirt' or 'classic fit', as it likely does not match the task."
+  ]
+}

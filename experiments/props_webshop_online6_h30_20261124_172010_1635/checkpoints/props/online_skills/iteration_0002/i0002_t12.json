@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 5946,
+  "skills": [
+    "Search with concise queries including key attributes like 'long sleeve' and 'army' to surface relevant products early.",
+    "Before buying, verify the product page lists the exact required size (e.g., '5x-large big') and color; do not assume from title alone.",
+    "Clicking 'Buy Now' without selecting the correct size option leads to a failed purchase; ensure size is chosen from the options list.",
+    "If search results are irrelevant, refine the query rather than paging through many results; avoid clicking unrelated items.",
+    "Use the product page's color and size filter options to confirm availability of the exact variant before purchase.",
+    "Avoid repeating the same clicks (e.g., on size or color) when the observation does not change; instead, return to search and try a new query."
+  ]
+}

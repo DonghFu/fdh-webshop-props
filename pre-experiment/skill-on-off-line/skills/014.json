@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 14,
+    "worker_seed": 1014,
+    "goal_index": 295
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "244e75de4f337c2269c7a49bd14f0bdf8b54a869b9bc3fbc6371238f1cd41f9a",
+  "rules": [
+    "Start with a concise query containing only essential terms, e.g. <action>search[women's short sleeve tops green]</action>, rather than stuffing every attribute into one long search string that returns irrelevant men's items.",
+    "When search results contain no matching women's tops, do not repeatedly re-run the same query or loop through pages; instead refine the query with different keywords or category phrasing.",
+    "Before clicking, screen each result title for gender, sleeve length, and item type; skip men's shirts, pants, pajamas, bags, hoodies, jumpsuits, and sleeveless tank tops even if they mention 'women'.",
+    "After opening a product page, verify size medium and color green are available, and confirm short sleeve, unique design, relaxed fit, button closure, polyester spandex, machine washable, and price under $50 before purchasing.",
+    "For a plausible women's short-sleeve top such as B07MGB73NJ, open its product page and verify material, closure, fit, green color, medium size, and price; the search-result title alone is not enough evidence.",
+    "If no match appears after several pages, return to search with a new query and avoid alternating <action>click[next >]</action> and <action>click[< prev]</action>; always emit exactly one well-formed <action>...</action> per turn with no trailing text."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

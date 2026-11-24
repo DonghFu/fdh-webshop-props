@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 5,
+    "worker_seed": 1005,
+    "goal_index": 491
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "7da952350e6e5526c3d6fdbfbcdf6e0a2a717249edbf487723618539ebed2ebc",
+  "rules": [
+    "Use a short core search query (e.g., men's t-shirt) instead of one long concatenated attribute string; verbose full-requirement searches return the same irrelevant 50 results and waste turns.",
+    "Click on a plausible result ID (for example, <action>click[b07n7tdkxq]</action>) to open its detail page; never decide based only on the title and price shown in search listings.",
+    "On the product page, verify the exact required options—color pink, fit youth, size small, and price under $50—before selecting any option; if absent, return with <action>click[back to search]</action>.",
+    "When no listing matches, continue with <action>click[next >]</action> or <action>click[< prev]</action>; do not re-run the identical long query, since that only repeats the same search page.",
+    "Emit exactly one valid <action>...</action> per turn with no prose, quote fragments, or product text inside the tag; malformed actions leave the agent stuck on the same observation.",
+    "Do not buy or finalize until every required attribute (licensed, machine wash, heather fabric, needle sleeve, classic fit, pink, youth, small, under $50) is confirmed on the product detail page."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 792,
+  "skills": [
+    "Use a concise search query with only key attributes like 'women short sleeve loose top' to avoid irrelevant results; overly long queries return generic lists.",
+    "Before clicking a product, verify its title and price match the required color, size, and material; do not assume attributes from a partial match.",
+    "On a product page, select the exact color (e.g., a3-gray) and size (large) from the available options before purchasing; clicking Buy Now without selection yields no options.",
+    "If a product lacks the required color or size options, abandon it and return to search rather than buying a mismatched item.",
+    "Avoid clicking 'Next >' repeatedly on search results; instead, refine the query or use filters to narrow down to the target product.",
+    "Do not buy a product based solely on price or title keywords; check that all specified attributes (fit, sleeve, material, color, size) are confirmed in the product details."
+  ]
+}

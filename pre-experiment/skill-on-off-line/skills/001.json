@@ -1,0 +1,18 @@
+{
+  "task": {
+    "task_id": 1,
+    "worker_seed": 1001,
+    "goal_index": 207
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "e3b930e6151c0fce3c3fc410d25dc2ab1beaf74537c5f71420409476b847cbec",
+  "rules": [
+    "Avoid pasting the entire natural-language request into search; issue a compact query with key terms (e.g., men's shirt olive medium needle sleeve) and, if results are irrelevant, return to search and reformulate instead of re-running the same full sentence.",
+    "Before buying, click the product ID, then its Description/Features and verify every required attribute: wash cold, machine wash, polyester heather/cotton heather, needle sleeve, classic fit, olive, women's fit, medium, and price under $50.",
+    "On a product page, confirm that 'olive' appears in the available color options and 'medium' appears in the size options; if any required option is missing, do not buy and return to search.",
+    "For any observed candidate such as B09QQP3356, treat it as a partial match only: it is a men's polo with black/gray/light blue options and lacks olive, needle sleeve, classic fit, and women's fit, so verify it before purchase.",
+    "If searches and pagination produce no match, do not loop through next/prev while repeating identical queries; recover by going back to search and trying a materially different query or inspecting a previously seen plausible candidate in detail.",
+    "Output a single admissible verb (search, click, or buy) in the exact form <action>...</action>; never emit free text, truncated phrases, or non-actions."
+  ]
+}

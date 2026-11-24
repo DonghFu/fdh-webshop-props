@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 2007,
+  "skills": [
+    "Use search queries with only key terms like 'navy men's t-shirt medium' to avoid irrelevant results; overly long queries return generic lists.",
+    "Before buying, open the product page and verify all required attributes (material, fit, sleeve, color, size) via Description/Features; do not assume from title alone.",
+    "When on a product page, select the exact color and size options (e.g., click 'navy' and 'medium') before purchasing; buying without selection yields zero reward.",
+    "Avoid buying products whose titles do not explicitly match the required material (e.g., polyester heather, cotton heather) and fit (classic fit); novelty or unrelated items fail.",
+    "If search results lack matching items, refine the query or browse next pages instead of repeatedly clicking the same product; persistence on a mismatched item wastes steps.",
+    "Use the 'Description' or 'Features' sections to confirm machine washability and official licensing, as these are not visible in search listings."
+  ]
+}

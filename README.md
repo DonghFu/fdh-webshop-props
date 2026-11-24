@@ -7,9 +7,9 @@
 | 目录 | 用途 |
 |---|---|
 | [AgentRLOPD/](AgentRLOPD/) | 训练源码、环境适配、算法实现、启动脚本、测试和项目文档。 |
-| [experiments/](experiments/) | 两次运行的配置快照、固定评测题单和已落盘的标量指标。 |
-| [pre-experiment/](pre-experiment/) | WebShop 前置观察实验代码和运行脚本，用于比较 Base、在线 skill 和 SDAR skill。 |
-| [verl-agent/](verl-agent/) | Linux x86-64 Conda 显式包清单、pip 安装清单以及二进制环境的恢复说明。 |
+| [experiments/](experiments/) | 两次运行的配置快照、固定评测题单、已落盘的标量指标和逐题生成的 skill。 |
+| [pre-experiment/](pre-experiment/) | WebShop 前置观察实验代码、运行脚本、skill 与汇总，用于比较 Base、在线 skill 和 SDAR skill。 |
+| [verl-agent/](verl-agent/) | Linux x86-64 Conda 显式包清单、pip 安装清单以及环境重建说明。 |
 | [webshop-online-props-data/](webshop-online-props-data/) | 说明如何重建训练和评测占位 Parquet。WebShop 任务由环境生成。 |
 
 商品数据和索引放在服务器的外部资源目录，模型放在 `models/`，运行权重与逐 token 轨迹放在实验运行目录。依赖和重新连接这些资源的方法见下文。
@@ -52,7 +52,7 @@
 
 ## 运行
 
-在 Linux x86-64 GPU 主机恢复 [verl-agent](verl-agent/) 并准备 Qwen3-1.7B。将 WebShop 的 `data` 和 `search_engine/indexes` 绑定到同一 1K 商品目录与索引。对应位置位于 `AgentRLOPD/agent_system/environments/env_package/webshop/webshop/`。用 [占位文件说明](webshop-online-props-data/) 生成训练和验证 Parquet，并通过运行环境配置 `LLM_JUDGE_API_KEY` 或 `DEEPSEEK_API_KEY`。
+在 Linux x86-64 GPU 主机按 [依赖清单](verl-agent/) 重建 `verl-agent`，并准备 Qwen3-1.7B。将 WebShop 的 `data` 和 `search_engine/indexes` 绑定到同一 1K 商品目录与索引。对应位置位于 `AgentRLOPD/agent_system/environments/env_package/webshop/webshop/`。用 [占位文件说明](webshop-online-props-data/) 生成训练和验证 Parquet，并通过运行环境配置 `LLM_JUDGE_API_KEY` 或 `DEEPSEEK_API_KEY`。
 
 在原服务器运行：
 

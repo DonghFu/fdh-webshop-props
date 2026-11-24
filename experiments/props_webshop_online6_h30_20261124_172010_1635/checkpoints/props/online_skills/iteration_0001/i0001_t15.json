@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 4059,
+  "skills": [
+    "Use a concise search query with key attributes like 'navy', 'small', and 'classic fit' to narrow results, avoiding overly long queries that may fail.",
+    "Before buying, verify the product page shows the required fit type (women), color (navy), and size (small) by selecting those options explicitly.",
+    "Do not purchase a product if its title or details do not match all required attributes; check the description and features before clicking 'Buy Now'.",
+    "If the initial search results are irrelevant, use pagination or refine the search rather than clicking on a random product that seems close.",
+    "When a product page offers filter options like fit type, color, and size, select the exact required values (e.g., 'women', 'navy', 'small') before considering purchase.",
+    "Avoid buying items that are clearly not the target (e.g., women's sweaters or novelty shirts) even if they appear in results; focus on men's t-shirts or tanks with the specified materials."
+  ]
+}

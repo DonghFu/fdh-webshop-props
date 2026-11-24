@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 1350,
+  "skills": [
+    "Search with concise queries including key attributes like 'navy combi' and '8.5 wide' to surface relevant products quickly.",
+    "When a product page shows size and color options, click the exact required size (e.g., '8.5 wide') and color (e.g., 'navy combi') before purchasing to ensure correct selection.",
+    "Verify product details by clicking 'Description' to confirm features like arch support and rubber outsole before buying.",
+    "Avoid clicking 'Buy Now' without selecting required options; incomplete selections reduce reward.",
+    "If search results are irrelevant, refine query with fewer terms rather than repeating the same search.",
+    "Check price range on product page; if it exceeds the limit, return to search for alternatives instead of purchasing."
+  ]
+}

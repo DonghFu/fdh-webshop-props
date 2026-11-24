@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 5633,
+  "skills": [
+    "Search with concise queries including key attributes like 'men's loafers' and 'rubber outsole' to get relevant results; avoid overly long queries that may not filter well.",
+    "When on a product page, verify the exact color option (e.g., 'l.brown137') and size (e.g., '9.5') are available before purchasing; clicking 'Buy Now' without selecting them leads to incorrect options.",
+    "If the product page shows a default size/color that doesn't match the goal, click the specific size and color options to select them; ensure the selection is reflected before buying.",
+    "Avoid clicking 'Buy Now' immediately after opening a product; first check the product details and options to confirm all required attributes are present.",
+    "If search results show irrelevant items (e.g., women's shoes, non-shoe products), refine the search query with more specific terms like 'men's loafers slip-resistant' to narrow results.",
+    "When a product seems to match, confirm the price range is below the specified maximum (e.g., under $70) and that the product type (loafers/slip-ons) is correct before purchasing."
+  ]
+}

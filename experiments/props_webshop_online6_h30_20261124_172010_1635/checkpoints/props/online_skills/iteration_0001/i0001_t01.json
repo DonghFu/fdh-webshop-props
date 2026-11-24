@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 3741,
+  "skills": [
+    "Search with concise product keywords like 'women's long sleeve quick dry shirt' to surface relevant items.",
+    "Click the product whose title explicitly mentions quick dry and long sleeve for women.",
+    "On the product page, select the required color option (e.g., b-orange-thumbhole) before buying.",
+    "Select the required size (e.g., large) from the size options before purchasing.",
+    "Verify the price range shown is below the budget (e.g., $40) before clicking Buy Now.",
+    "Avoid buying without selecting both color and size; incomplete options reduce the score."
+  ]
+}

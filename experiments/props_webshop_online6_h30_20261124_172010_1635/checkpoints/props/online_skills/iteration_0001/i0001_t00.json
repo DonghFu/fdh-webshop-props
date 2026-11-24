@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 5786,
+  "skills": [
+    "Search with the exact product name and flavor, e.g., 'Organic Raw Sprouted Hi-Protein Whole Food Bars chocolate (12-pack)', to surface the target item directly.",
+    "When a search returns a product page, click the specific flavor option (e.g., 'chocolate (12-pack)') before buying to ensure the correct variant is selected.",
+    "Verify the product title and price on the detail page match all required attributes (plant-based, dairy-free, gluten-free, 12-pack, under $80) before clicking 'Buy Now'.",
+    "Avoid purchasing items that do not explicitly state the required pack size (e.g., a 10-pack) or flavor (e.g., vanilla or cold brew coffee) even if other criteria match.",
+    "If the initial search results show a promising product but the detail page lacks the needed flavor option, return to search and refine the query with the exact flavor and pack size.",
+    "Do not click 'Buy Now' on a product page that displays a different flavor than requested; instead, navigate back and search for the correct flavor variant."
+  ]
+}

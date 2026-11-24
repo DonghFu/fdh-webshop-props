@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 3514,
+  "skills": [
+    "Search with concise queries; overly long queries return irrelevant results.",
+    "Verify product details (color, size, price) before clicking Buy Now.",
+    "Use available filters (color, size) to narrow results instead of guessing.",
+    "Avoid buying items that don't match all specified attributes.",
+    "Check product description for material and fit details before purchase.",
+    "If search results are irrelevant, refine query with fewer terms."
+  ]
+}

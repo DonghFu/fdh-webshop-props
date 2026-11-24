@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 5586,
+  "skills": [
+    "Use the product detail page's filter options (fit type, color, size) to verify attributes before buying, rather than assuming from search titles.",
+    "Do not buy a product based only on a partial match (e.g., 'tuxedo' in name); check that all required materials, fit, and size are confirmed in the item's features.",
+    "When search results are irrelevant, refine the query with fewer, more specific terms (e.g., 'baby blue tuxedo shirt') instead of repeating long queries that return the same generic list.",
+    "If a product page shows filter options but no explicit attribute details, click 'Description' or 'Features' to inspect the actual specifications before proceeding to purchase.",
+    "Avoid clicking 'Buy Now' when the product page lacks verified details for critical attributes like material or sleeve type; instead, return to search to find a better match.",
+    "After viewing a product that does not match, use 'back to search' to start a new targeted search rather than paging through many irrelevant results."
+  ]
+}

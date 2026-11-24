@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 2397,
+  "skills": [
+    "Use search queries that include only the most specific required attributes (e.g., 'black x-large') to avoid irrelevant results; broad queries return generic items.",
+    "Before clicking a product, verify from the search listing that its title and price plausibly match all required attributes (color, size, fit, material); do not click items with mismatched titles.",
+    "On a product page, check the available color and size options; if the required 'black' or 'x-large' is not listed, do not proceed to buy.",
+    "Do not purchase a product unless its page explicitly confirms every required attribute (e.g., fit type 'women', material 'polyester heather'); unverified assumptions lead to failure.",
+    "If search results do not show a matching item, refine the query with different key terms (e.g., 'heather') rather than repeatedly paging through irrelevant results.",
+    "Avoid buying bulk or multi-pack items when the task specifies a single item with exact attributes; such products rarely match all criteria."
+  ]
+}

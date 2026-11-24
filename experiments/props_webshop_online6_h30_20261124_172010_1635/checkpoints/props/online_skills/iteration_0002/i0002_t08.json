@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 5931,
+  "skills": [
+    "Search with concise queries using only key terms like 'slim fit men's suits sport coats' to avoid irrelevant results",
+    "If search results show unrelated items (e.g., t-shirts, women's clothing), do not repeatedly re-run the same query; instead, refine by adding specific attributes like 'army green' or 'xx-large'",
+    "When viewing a product page, verify all required attributes (color, size, price) are available before clicking 'Buy Now'; if a required color like 'army green' is absent, return to search",
+    "Use pagination ('next >') to explore more results only if current page lacks matches, but avoid excessive page-flipping without query refinement",
+    "Do not click on products that clearly do not match the category (e.g., shirts, t-shirts) even if price is low; focus on suits or sport coats",
+    "If a search yields zero results, revert to a broader query rather than trying to search by product IDs or malformed strings"
+  ]
+}

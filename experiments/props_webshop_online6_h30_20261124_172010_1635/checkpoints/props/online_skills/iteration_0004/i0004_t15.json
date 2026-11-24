@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 1792,
+  "skills": [
+    "Search with concise product keywords like 'women hoodie sand camo' to surface relevant items; verbose care-instruction queries return unrelated results.",
+    "On a product page, verify the color option list includes the exact required color (e.g., 'sand camo') before selecting it; do not assume from title alone.",
+    "Select the required size (e.g., 'medium') explicitly on the product page before purchasing; buying without selection may default incorrectly.",
+    "Check the product's available color options; if the required color is absent (e.g., only 'bass purple'), abandon that item and return to search.",
+    "Use the price shown on the product page to confirm it meets the upper limit; a price range like '$36.99 to $48.99' is acceptable if under the cap.",
+    "Avoid clicking 'Buy Now' without confirming all required attributes (color, size) are selected; premature purchase yields low reward."
+  ]
+}

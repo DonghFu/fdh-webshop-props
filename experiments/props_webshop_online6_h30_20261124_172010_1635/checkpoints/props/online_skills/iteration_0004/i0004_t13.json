@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 2666,
+  "skills": [
+    "Use the search bar with a concise query combining key attributes like 'men's shirt navy 4t' rather than listing every detail, as verbose queries return generic results.",
+    "When search results show irrelevant novelty items, do not click them; instead, use the 'fit type', 'color', and 'size' filters on the results page to narrow down to men, navy, and 4t.",
+    "Before buying, verify the product's description and features match all required attributes (material, wash instructions, fit, sleeve type) by clicking 'Description' or 'Features'; do not assume from the title alone.",
+    "Avoid repeatedly clicking the same filter or search action without new information; if results don't change, go back to search and try a different query or filter combination.",
+    "If the first page of results lacks a match, paginate through pages using 'Next >' to find the target product, but stop if pages become irrelevant (e.g., unrelated items).",
+    "Do not purchase a product that only partially matches (e.g., correct size/color but wrong material or fit); continue searching until all criteria are met."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 11,
+    "worker_seed": 1011,
+    "goal_index": 43
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "da747864579784dd808bf15191dc4f6701997c998565a7f956cf7c490849b66e",
+  "rules": [
+    "Use a focused query such as <action>search[men's henleys short sleeve regular fit]</action>; do not repeat the whole task text, which returns noisy unrelated results.",
+    "Scan results for titles that match men's henley, short sleeve, and fit, then click those candidates; avoid repeatedly clicking next/prev without opening any product.",
+    "On each product page, verify the required options exist: color light grey and size x-large; if missing, return to search and refine instead of buying.",
+    "Open Features or Description to confirm wash-care claims like Wash cold, Hand Wash Recommended, Machine Wash Cold, and any fit wording; search titles alone do not prove these.",
+    "Before clicking <action>buy now</action>, select the exact required color and size options; purchasing without selecting them loses points even if the ASIN is right.",
+    "For an observed regular-fit short-sleeve men's henley candidate, verify its options and features before purchase; do not assume it matches just because it appears in search results."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

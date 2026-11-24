@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 1953,
+  "skills": [
+    "Search with concise queries like 'loose fit women's tops' to avoid irrelevant men's items.",
+    "Before clicking a product, verify it is for women and matches the required sleeve type from the title.",
+    "On a product page, select the exact color option (e.g., b2-black) and size (small) before buying.",
+    "If the desired color option is not listed, do not buy; return to search and refine the query.",
+    "Avoid buying products with mismatched attributes (e.g., men's or wrong color) even if price is low.",
+    "Use pagination or new searches to find items with the exact required color and size."
+  ]
+}

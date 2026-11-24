@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 1328,
+  "skills": [
+    "Search with concise attribute terms like 'needle sleeve classic fit navy small' to surface relevant listings.",
+    "Before clicking a product, verify its title explicitly states required attributes (e.g., 'classic fit', 'navy') rather than assuming from search results.",
+    "On product pages, inspect the available size and color options; click the exact 'small' and 'navy' options before purchasing.",
+    "Avoid buying items whose titles indicate mismatched fit (e.g., 'slim-fit') or color (e.g., 'gray') even if price is low.",
+    "If a product page lacks explicit confirmation of all required attributes, return to search and refine query rather than proceeding to buy.",
+    "Use the 'Buy Now' action only after confirming the product page shows the correct size and color selections; otherwise, the purchase will not match the goal."
+  ]
+}

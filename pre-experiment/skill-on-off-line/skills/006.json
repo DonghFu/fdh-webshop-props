@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 6,
+    "worker_seed": 1006,
+    "goal_index": 60
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "8af352497fae19fcbd25d179f1e4e0e7e0bceaecace5f33707148beee1606669",
+  "rules": [
+    "Start with a concise search using core terms like \"men's dress shirt cotton spandex classic fit short sleeve\" instead of embedding color, size, and price in one long query; long queries in the logs returned the same irrelevant list.",
+    "Always wrap the chosen next step in <action>...</action> tags, using only valid actions such as search[...], click[next >], click[< prev], click[back to search], or click[<product id>].",
+    "When the result list shows no dress shirts—only t-shirts, polos, women's tops, pants, or pajamas—do not keep paging through all 50 results; go back to search and refine the query.",
+    "Open any plausible result by clicking its product link and verify on the product page that \"Shipwreck Burgundy\" and \"2X\" are available options, the fabric is cotton spandex, the fit is classic, and the price is under $60.",
+    "Reject titles that merely mention \"short sleeve\" or \"cotton\" unless the full product details confirm cotton spandex, classic fit, and a dress-shirt style; vague or mixed garment types are not matches.",
+    "If repeating the same query returns the same results, do not loop through pages again; recover by searching a different phrase, for example \"shipwreck burgundy men's dress shirt\" or \"cotton spandex dress shirt 2X\"."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

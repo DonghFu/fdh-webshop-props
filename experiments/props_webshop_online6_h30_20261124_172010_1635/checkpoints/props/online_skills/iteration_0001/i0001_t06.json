@@ -1,0 +1,12 @@
+{
+  "step": 1,
+  "task_id": 2543,
+  "skills": [
+    "Start with a concise search query using only the most specific product terms (e.g., 'women's shorts black x-large') to avoid irrelevant results.",
+    "When search results appear, scan titles and prices to identify items that match the core product type and price constraint before clicking.",
+    "Click on a product only if its title clearly indicates it is the correct item type (e.g., shorts) and price is under the limit; ignore unrelated items like pants or shirts.",
+    "On the product page, verify that the displayed color and size options include the required ones (e.g., black, x-large) before proceeding to purchase.",
+    "If the product page shows the correct color and size are available, click 'Buy Now' directly without exploring extra tabs like Description or Features.",
+    "Avoid overloading the search query with every attribute; use a short query and rely on the product page to confirm details like fit and waist type."
+  ]
+}

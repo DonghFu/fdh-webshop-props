@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 10,
+    "worker_seed": 1010,
+    "goal_index": 427
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "ffc33ea798a9ff60c650dfc536346a9e6e5f9096f5adf7e2906d100e8a4211b8",
+  "rules": [
+    "Keep every step as exactly one valid action in <action>...</action>; put reasoning outside the tag and never include prose inside the action, or the turn fails.",
+    "Use short keyword queries like search[men's slip-on loafers] instead of repeating all attributes; long full-criteria searches return the same 50-result page and waste turns.",
+    "Click a product and check its option list for exact size 9 and color 1877blue before buying; a title/price match alone is not proof.",
+    "After opening a product, click features or description to verify rubber outsole and slip resistance; these required attributes are not shown in search titles.",
+    "If the current product lacks any required option (e.g., B07HP6LVRS has no size 9), click[back to search] and inspect another men's loafer; do not re-run the identical search.",
+    "Candidate B07S7HDC88 has size 9 and 1877blue under $70; verify its Features/Description for rubber outsole and slip resistance before selecting it."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

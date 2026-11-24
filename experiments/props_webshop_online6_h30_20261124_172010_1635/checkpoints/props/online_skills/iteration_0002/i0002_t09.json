@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 5246,
+  "skills": [
+    "Search with concise queries including key attributes like 'type21-grey' and 'height adjustable' to surface relevant chairs; overly long queries return broad irrelevant results.",
+    "When a product page shows color options, click the exact 'type21-grey' option to select the required variant before purchasing.",
+    "Verify price on the product page is below the $130 limit; reject items like the $139.99 Wahson chair that exceed it.",
+    "Check product title and features for 'height adjustable' and 'easy assemble'; avoid buying chairs lacking these stated attributes.",
+    "If a clicked item is wrong (e.g., a lamp), return to search immediately rather than repeating the same search query.",
+    "Prioritize the MTFY chair (B08P8LRFZ4) at $95.99 with type21-grey option, as it scored 0.857 in multiple attempts; buy it after confirming color."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 4597,
+  "skills": [
+    "Start by clicking a promising product from search results to reveal its filter options, rather than repeating broad searches.",
+    "On a product page, select the exact required size option (e.g., '7 ft 9 in x 10 ft 8 in') to narrow the item.",
+    "After selecting size, choose the exact required color option (e.g., 'navy | red') to ensure the item matches.",
+    "Verify the item shape is set to 'runner' before purchasing, as shape is a key attribute.",
+    "Do not click 'Buy Now' unless all required attributes (size, color, shape) are explicitly selected; partial selections reduce reward.",
+    "If search results show irrelevant items, click into a product to access filters instead of paging through many results."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 3,
+    "worker_seed": 1003,
+    "goal_index": 420
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "13240eeec6bb5fe3bd2abf46716f8ee5aa21ddbdd367c157268fe834eb71db82",
+  "rules": [
+    "Search once with a concise category query such as \"loose fit women's tops\" instead of repeating long attribute sentences; the broad search page will be the same, so verify color/size/price on product pages, not by re-querying.",
+    "Treat a search result as a candidate only when the title says women's loose-fit top/tee/blouse with short or long sleeve and the listed price is under $50; absence of color/size in the title is not a reason to discard it.",
+    "B09NPML43M is only a candidate: click it and require that its product page actually lists the exact option c3-black and size small, and that the price stay below $50, before considering it further.",
+    "Before <action>click[buy now]</action>, explicitly select the exact c3-black color and small size options shown on the page; never buy with no selections or with a similar color such as a1-black.",
+    "If the required options are not available on a candidate's page, recover by clicking '< Prev' or 'Back to Search' and inspect the next plausible candidate; do not loop through 'Next'/'< Prev' without opening product pages.",
+    "Always emit one complete valid action inside <action>...</action> (e.g., search[...], click[...], buy now); truncated or invented action text ends the rollout and scores zero."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

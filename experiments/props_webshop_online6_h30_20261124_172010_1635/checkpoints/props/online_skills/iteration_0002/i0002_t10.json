@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 3637,
+  "skills": [
+    "Search with concise keywords like 'wall mounted decorative mirror 60x60cm' to surface relevant mirrors; avoid overly long queries that may return irrelevant items.",
+    "When a product listing shows multiple size options, click the exact size option (e.g., '60x60cm | 23.62x23.62in') before purchasing to ensure the correct variant is selected.",
+    "Verify the displayed price is below the budget (e.g., $100 < $130) before clicking 'buy now'; do not assume a product meets criteria without checking.",
+    "If a search returns many irrelevant products, click on the most promising mirror (e.g., one with matching size and price) to inspect its details rather than browsing all results.",
+    "Avoid clicking 'buy now' without selecting the required size option; doing so results in a lower reward (0.75) because the purchased item lacks the specified attribute.",
+    "Use the product page's size selector to confirm the exact dimensions match the requirement; the title may show a default size (e.g., 70x70cm) but the option list includes the needed size."
+  ]
+}

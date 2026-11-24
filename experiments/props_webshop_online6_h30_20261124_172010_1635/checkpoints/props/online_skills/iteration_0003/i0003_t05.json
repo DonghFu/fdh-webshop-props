@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 6263,
+  "skills": [
+    "Use a concise search query with key attributes like 'hdmi cable blue braided 1-pack' instead of listing every feature.",
+    "Click on a promising product from search results to open its detail page and inspect available options.",
+    "On the product page, explicitly select the required size (e.g., '1-pack') and color (e.g., 'blue braided') before purchasing.",
+    "Verify the product title and price match all requirements (gold plated, high speed, heavy duty, under $50) before buying.",
+    "Avoid clicking 'Buy Now' without selecting the correct options; missing options reduces the reward.",
+    "Do not waste turns on irrelevant pages or products; return to search and refine the query if results are off-target."
+  ]
+}

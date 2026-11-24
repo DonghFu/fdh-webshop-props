@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 6370,
+  "skills": [
+    "Use search queries with only key terms like 'men's dress shirt' to avoid irrelevant results.",
+    "When search results show unrelated items, refine the query by removing conflicting attributes (e.g., 'women') and focus on core product type.",
+    "Before clicking a product, verify from the listing that it matches all required attributes (color, size, fit, material) to avoid wasted steps.",
+    "If a product page lacks the required color or size options, do not click 'Buy Now'; instead, return to search and continue filtering.",
+    "Use the product page's filter options (color, size, fit type) to select the exact specifications before purchasing.",
+    "Avoid purchasing items that are not explicitly men's dress shirts, even if they are under the price limit, as they will not match the task."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 1542,
+  "skills": [
+    "Use search queries with only the most distinctive required terms (e.g., 'pink youth x-small t-shirt') to avoid irrelevant results.",
+    "When a product page shows available colors, only click a color if it is listed; do not click a color that is not an option.",
+    "Before buying, verify the product page lists all required attributes (fit type, size, color, material) and that the price is within the limit.",
+    "If search results repeatedly show unrelated items, refine the query by removing overly specific terms like 'needle sleeve' or 'classic fit'.",
+    "Use the 'fit type' filter on a product page to select 'youth' before checking size and color.",
+    "Do not purchase a product based on title alone; open the product page and check its description and features for exact matches."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "step": 4,
+  "task_id": 6209,
+  "skills": [
+    "Use a concise search query with key attributes like 'cotton spandex dress shirt navy 4x-large tall' to surface relevant items early.",
+    "Before buying, open the product page and verify the exact size option (e.g., '4x-large tall') and color (e.g., 'navy') are available and selected.",
+    "Avoid clicking 'Buy Now' without first selecting the required size and color options on the product page; unselected options reduce reward.",
+    "If a product page lacks the needed size or color options, return to search and try a different listing rather than purchasing a mismatched item.",
+    "Do not click on unrelated items like polo shirts or t-shirts when the task specifies 'dress shirts'; check the product title for exact type.",
+    "When search results are irrelevant, refine the query with more specific terms (e.g., 'classic fit short sleeve') instead of paging through many results."
+  ]
+}

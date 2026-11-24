@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 7,
+    "worker_seed": 1007,
+    "goal_index": 264
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "52f3a89fed2d7f27cb5d969a2303b283ac102878670ca6a930a4f7625d46c0bf",
+  "rules": [
+    "Start with a concise query containing key attributes (e.g., men's polo relaxed fit needle sleeve navy blue 3x-large) and review returned products; if the same broad irrelevant list reappears, change the query instead of repeating it.",
+    "In search results, focus only on actual men's polo shirts; skip t-shirts, women's tops, jackets, pajamas, and hats even if they are cheap or under $60.",
+    "Click into any plausible polo candidate and use the product page to verify relaxed fit, needle sleeve, navy blue, 3x-large, and price under $60 before considering it; do not buy unless every requirement is confirmed.",
+    "Select the exact required options: click navy blue and 3x-large only if those options are present; never click a different color such as light blue as a substitute.",
+    "After clicking an option, confirm the selection; if the product page still shows no matching color/size or lacks required attributes, go back to search or the previous page and continue with other candidates.",
+    "Always submit a complete valid action exactly in the form <action>search[...]</action> or <action>click[...]</action>; do not emit truncated or free-text fragments."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

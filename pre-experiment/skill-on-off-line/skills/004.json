@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 4,
+    "worker_seed": 1004,
+    "goal_index": 352
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "a68568a228dec92cb743c69211e4bffa2e418da5ce80336a961389991e369159",
+  "rules": [
+    "Issue a concise query with essential terms only, e.g. <action>search[gluten free pecan protein 7.7 ounce]</action>; long full-sentence queries return the same unfiltered list and waste turns.",
+    "Treat search titles as leads, not matches: click the product ID for any result that mentions pecan or 7.7 oz, then verify gluten-free, protein, size '7.7 ounce (pack of 1)', and price under $50.",
+    "Check flavor and pack-size options exactly: reject 'chocolate peanut butter', 'vanilla', 'herb' or multi-pack/other-ounce items even if they are gluten-free or high-protein.",
+    "If no match after one or two pages, recover by <action>click[back to search]</action> and trying a reworded query rather than endlessly clicking next/prev.",
+    "Never emit plain text as an action; each reply must be exactly one valid action like <action>search[...]</action>, <action>click[...]</action>, or <action>click[back to search]</action>.",
+    "Verify price before deciding: only accept a concrete numeric price strictly below 50.00; reject $100.0 placeholder prices and range prices like $38.79 to $172.8."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

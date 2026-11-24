@@ -1,0 +1,24 @@
+{
+  "task": {
+    "task_id": 9,
+    "worker_seed": 1009,
+    "goal_index": 21
+  },
+  "judge": "deepseek-v4-flash-0731",
+  "base_successes": 0,
+  "base_sha256": "5277c2335a33b7228205405ac04949953faf3be1fba04452b793c4f971eaec32",
+  "rules": [
+    "Use concise search queries with only key required terms (men's dress shirt, dark heather, youth, 4T, under $30) instead of repeating the full attribute list; long stuffed queries return unrelated novelty t-shirts and women's items.",
+    "Open promising product IDs from search results by <action>click[asin]</action> and inspect the product page description, options, and price before deciding; search titles alone are insufficient to confirm fabric, fit, color, and size.",
+    "On the product page, verify the available options actually include color dark heather, fit type youth, and size 4T, and that the price is under $30.00; if any required option is missing or conflicting, do not buy and return to search.",
+    "Reject search results whose title or price range contradicts the request (e.g., t-shirts, hoodies, women's clothing, or ranges above $30) without clicking them; only click items plausibly matching dress shirts under the budget.",
+    "If several result pages show no plausible candidates, don't repeat the same query or cycle Prev/Next; go back to search and change the query term order or drop noisy phrases like 'polyester heathers' to surface different products.",
+    "When lost, use <action>click[back to search]</action> to reset, then issue a new refined <action>search[...]</action> instead of looping through the same pages or revisiting already-seen irrelevant items."
+  ],
+  "judge_options": {
+    "max_tokens": 8192,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

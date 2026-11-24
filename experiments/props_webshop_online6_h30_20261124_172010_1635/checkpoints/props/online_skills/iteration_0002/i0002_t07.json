@@ -1,0 +1,12 @@
+{
+  "step": 2,
+  "task_id": 5085,
+  "skills": [
+    "Search with concise queries including key attributes like 'men's shorts drawstring grey small' to surface relevant candidates.",
+    "Before buying, open the product page and verify the exact color option (e.g., 'grey' vs 'heather charcoal') and size are selected.",
+    "Do not purchase a product whose title indicates a different gender (e.g., 'Womens') even if price and size seem to match.",
+    "If the product page lacks the required color option, return to search rather than repeatedly clicking unavailable colors.",
+    "Use the product page's color and size selectors to confirm the exact variant matches all requirements before clicking 'Buy Now'.",
+    "Avoid buying based solely on title keywords; check the product page for explicit color and size availability to ensure full match."
+  ]
+}

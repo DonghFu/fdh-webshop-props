@@ -1,0 +1,54 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "expected_tasks": 15,
+  "episodes_per_task": 4,
+  "judge_skills": 15,
+  "paired_tasks": 15,
+  "arms": {
+    "base": {
+      "tasks": 15,
+      "episodes": 60,
+      "successes": 0,
+      "accuracy": 0.0,
+      "pass_at_4": 0.0
+    },
+    "sdar": {
+      "tasks": 15,
+      "episodes": 60,
+      "successes": 0,
+      "accuracy": 0.0,
+      "pass_at_4": 0.0
+    },
+    "guided": {
+      "tasks": 15,
+      "episodes": 60,
+      "successes": 13,
+      "accuracy": 0.21666666666666667,
+      "pass_at_4": 0.26666666666666666
+    }
+  },
+  "paired_effects": {
+    "guided_minus_sdar": {
+      "percentage_points": 21.666666666666668,
+      "paired_task_bootstrap_95_percent_interval": [
+        3.3333333333333335,
+        43.333333333333336
+      ]
+    },
+    "guided_minus_base": {
+      "percentage_points": 21.666666666666668,
+      "paired_task_bootstrap_95_percent_interval": [
+        3.3333333333333335,
+        43.333333333333336
+      ]
+    },
+    "sdar_minus_base": {
+      "percentage_points": 0.0,
+      "paired_task_bootstrap_95_percent_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "complete": true
+}

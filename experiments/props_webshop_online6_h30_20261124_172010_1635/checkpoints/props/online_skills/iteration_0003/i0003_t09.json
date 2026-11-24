@@ -1,0 +1,12 @@
+{
+  "step": 3,
+  "task_id": 5921,
+  "skills": [
+    "Search with concise queries like 'men's underwear stretch cotton spandex x-large' to surface relevant items, avoiding overly long phrases that dilute results.",
+    "Before buying, open the product page and verify the exact size option (e.g., x-large) is available and select it; do not assume from the title alone.",
+    "Check the product title and description for 'cotton spandex' or 'stretch fabric' before purchasing; items like fishnet or novelty underwear may not match.",
+    "If search results show irrelevant categories (e.g., women's clothing), return to search and refine the query rather than clicking unrelated products.",
+    "Use the 'Back to Search' action to reset after exploring a wrong product, then re-search with adjusted terms instead of paging through irrelevant results.",
+    "Confirm the price is under the limit from the product page before clicking 'Buy Now'; ignore items with price ranges exceeding the cap."
+  ]
+}
