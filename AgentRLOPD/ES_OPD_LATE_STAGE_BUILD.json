@@ -1,0 +1,17 @@
+{
+  "base": "ES-OPD v2 patch; upstream SDAR is insufficient",
+  "purpose": "Controlled late-stage route-to-uniform and coefficient-decay comparisons",
+  "local_tests": "104 passed; ruff, compileall, git diff --check passed",
+  "real_8xH100": "not run",
+  "files_sha256": {
+    "es_opd/core.py": "4ec1cf7e3652034c9f9f7e3307329a6f96e2db3e0052fb783850b901bddea563",
+    "es_opd/trainer.py": "323fb5397793829dc7693dd3d6ad5c6dfeb8d4c0a8473da94342a3b4a0e64bf4",
+    "es_opd/validation.py": "fb154ffa1c1c1d6defcf771db31c77158a9138cf570e27cf9d7a4a1a886705cd",
+    "es_opd/check_run.py": "52f8a0a69f85a7e50126ac36aee9648f9b194872af0932bd6df2e0846d915d6b",
+    "es_opd/launch.py": "ab51ed94b5c84b87cd1661dca2231213b68c5f77ea7242132955ed2e8f8f9394",
+    "es_opd/tests/test_v2.py": "9449a1baf298f6dd04ebcb4ecef71ed6471d8d71c5a32e0fabe4efa5b633fd49",
+    "es_opd/tests/test_run_checks.py": "fa88ed1013a5464ed39f7302a1a7f2600605e482577c60fe4153d4e10e1022f4",
+    "verl/trainer/config/es_opd.yaml": "cf2ab5100e63404fc8b2cb8e12ac6009b6875e1f84c8a2bbc367853a9136071c",
+    "ES_OPD_LATE_STAGE.zh-CN.md": "48c01d26c8ce11b4f2318c2cc8b4b9ed8ccaedeb78025f0c7eb2f0efa3173ef6"
+  }
+}

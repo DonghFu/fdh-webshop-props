@@ -1,0 +1,41 @@
+{
+  "repository": "https://github.com/aim-uofa/Self-Distillation-AgentRL",
+  "revision": "35a44f5c5647b1785ad23ddf0ffbd196b695bf86",
+  "license": "Apache-2.0; SkillNet MIT notice retained in skills/scienceworld/README.md",
+  "reference_files": {
+    "launchers/prepare_scienceworld.py": "58073a67e4a8ec76f1edf4c73aae264b91d79dcc611a88c491b43361303d260f",
+    "launchers/run_skill_method_1gpu.sh": "9d51c0ebbd184e300eb880960b032828e6e93fca978abc8d026d3bf1dda5b167",
+    "launchers/install_scienceworld.sh": "0d8227de2696fb152ffd2aa385a49b943b651e0e98f622e6fda6f50288431c3b",
+    "verl/trainer/ppo/rlsd_utils.py": "19a6c0cbe7715866677bdbb368299f68fc8e74e9f8b30385129be9195bacadca",
+    "verl/trainer/ppo/ray_trainer.py": "9eca830b04118b0b0f18f4361340614bede87edc8779be4eefa8f408612879e3",
+    "agent_system/multi_turn_rollout/rollout_loop.py": "9d4ffa91fa8738f0131b24a380b1754a42b587aef1dac8e5f8aea6c5fdb51fd5"
+  },
+  "upstream_source_files": {
+    "agent_system/scienceworld_protocol.py": "f16f8cc9c57a8066e45e1be2c61201dd8a10ee90c6fc6164fcdb22375ac04e94",
+    "agent_system/environments/env_package/scienceworld/__init__.py": "285520ba23b37c340c64ecdd6d0cad44bf39f5be8e48322ef01885f47ca9f800",
+    "agent_system/environments/env_package/scienceworld/envs.py": "904186d6a3b7f2b45e29778c68e6a2b15d242281cca0c2538e260c30ca35ced2",
+    "agent_system/environments/env_package/scienceworld/manager.py": "0973434aaadeb2109067006dd63906905ff18684e7f48415988da21e4cd270d9",
+    "agent_system/evaluation/scienceworld.py": "405c44e173ab9dcd20c991d6459c447428fdb4b27d686673439fc9d1d1f76fdf",
+    "skills/scienceworld/README.md": "480c07a394045ed5c06d4e1d2288a8a18da8b40dcc640c803df09e94290bde77",
+    "skills/scienceworld/chemistry_mix.md": "3076e5a662a87b4171487283fd4ba9bc105d2611917f8368b6a658b41b65377e",
+    "skills/scienceworld/find.md": "f26b536bfbbcae23edf132b2fa3ca371d14a991f32002d4a9e1c33e0984b8a87",
+    "skills/scienceworld/general_skills.md": "cea6fbc1c0283384839307f795eaf7bb46beeb300820a34a3ec60a64040ec6af",
+    "skills/scienceworld/life_stages.md": "b549d4d6fa290f53592934c7f53884563caea8b686723cfc03647bffdb0f6181",
+    "skills/scienceworld/lifespan.md": "4749d2dcfeef52f0ff25b636d26c6167d17a7d5c092303cdd94c1bbe833591f1",
+    "skills/scienceworld/measure.md": "1a774194d8b4d9e27dc495cde6d889b01458ef099aea87f83c485c914950d6a6",
+    "skills/scienceworld/power.md": "80b5a01227f44fc2c29bdd06d02fa8e809e6b26076152ed29166c6d835f83f4f",
+    "skills/scienceworld/skill_mapping.json": "4628b3a271b55f8813c9a832a2b96f861a103f8e4e62cdbf56952c790753861a",
+    "skills/scienceworld/state_change.md": "4589bbc2143ab638fd51493e18d14222fbea7ef91503bf23b232d3c9ae6c9886",
+    "skills/scienceworld/test_conductivity.md": "2f609c7553b993878d7de3b30126e62ed73a82e0e44eda001d86bc96b0f8e7e3"
+  },
+  "adaptations": {
+    "simulator": "Original envs.py moved to agent_system/scienceworld_simulator.py with lazy Ray import; original package path reexports it so CPU preflight does not import environments/__init__.py and Torch.",
+    "data": "Pinned original prepare_scienceworld.py adapted to benchmark.scienceworld_data with local atomic IO helpers; unused standalone rollout-attempt checker omitted. Mapping, hashes, IDs, split and schema preserved.",
+    "metrics": "Preserved original metrics and added shared episode-final-row selector used by existing validator; only ScienceWorld branch changes.",
+    "resource_configuration": "Existing Qwen3 4B/8B stack, 8 H100, TP2 and vLLM .4 instead of reference Qwen3.5 models and TP1. No full reference requirements installation.",
+    "teacher": "Category skill dispatch added to existing shared SkillProvider; skill assets copied with their provenance/license.",
+    "cleanup": "ScienceWorld GRPO/SDAR runners close their own simulator workers on finish/failure.",
+    "environment": "User manually clones the working Qwen3 image environment and adds Java/ScienceWorld; launchers only activate named verl-scienceworld by default. The previous automatic setup helper was removed."
+  },
+  "paper_review": "analysis/scienceworld_paper_audit_20261015.json"
+}

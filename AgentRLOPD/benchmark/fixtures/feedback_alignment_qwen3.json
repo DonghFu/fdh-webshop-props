@@ -1,0 +1,127 @@
+{
+  "provenance": "Synthetic noncanonical Qwen3 response verified against the real tokenizer; not the unreturned failing server response",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "ids": [
+    151667,
+    158,
+    224,
+    105,
+    151900,
+    151668,
+    27,
+    1311,
+    29,
+    7201,
+    2163,
+    522,
+    1311,
+    29,
+    151645
+  ],
+  "pieces": [
+    "<think>",
+    "â",
+    "Ĥ",
+    "¬",
+    null,
+    "</think>",
+    "<",
+    "action",
+    ">",
+    "look",
+    "Ġaround",
+    "</",
+    "action",
+    ">",
+    "<|im_end|>"
+  ],
+  "text": "<think>€</think><action>look around</action><|im_end|>",
+  "prefixes": [
+    "",
+    "<think>",
+    "<think>�",
+    "<think>�",
+    "<think>€",
+    "<think>€",
+    "<think>€</think>",
+    "<think>€</think><",
+    "<think>€</think><action",
+    "<think>€</think><action>",
+    "<think>€</think><action>look",
+    "<think>€</think><action>look around",
+    "<think>€</think><action>look around</",
+    "<think>€</think><action>look around</action",
+    "<think>€</think><action>look around</action>",
+    "<think>€</think><action>look around</action><|im_end|>"
+  ],
+  "canonical": {
+    "input_ids": [
+      151667,
+      15056,
+      151668,
+      27,
+      1311,
+      29,
+      7201,
+      2163,
+      522,
+      1311,
+      29,
+      151645
+    ],
+    "offset_mapping": [
+      [
+        0,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        17,
+        23
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        24,
+        28
+      ],
+      [
+        28,
+        35
+      ],
+      [
+        35,
+        37
+      ],
+      [
+        37,
+        43
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        44,
+        54
+      ]
+    ]
+  },
+  "expected": [
+    9,
+    10
+  ]
+}

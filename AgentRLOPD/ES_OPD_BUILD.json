@@ -1,0 +1,43 @@
+{
+  "implementation": "ES-OPD v2 optional fixed-evaluation and normalization experiments",
+  "upstream_commit": "308153bb5f7d63cd57f301f432d616a072220e1b",
+  "local_validation": {
+    "pytest": "94 passed",
+    "ruff": "passed",
+    "compileall": "passed",
+    "git_diff_check": "passed",
+    "bash_syntax": "passed",
+    "two_process_cpu_gloo_ddp": "passed",
+    "cuda_fsdp_8h100": "not run",
+    "real_ray_textworld": "not run"
+  },
+  "changed_files_sha256": {
+    "ES_OPD_README.zh-CN.md": "575db9fd502f297a5c7369aa4d0bd361061c17ab5644364461714d5d1551e3d4",
+    "ES_OPD_V2.zh-CN.md": "187ece218d3495474466a05638c6f0550541c23e903e63ad1da4df33f27f6810",
+    "agent_system/environments/env_manager.py": "6ff11f7d317f327d2a55f7993384b711c1478fc08fcf070a8e4da66059e4e3a8",
+    "agent_system/environments/env_package/alfworld/envs.py": "1e2c9d2bd67724731a85504a32ab99013484c4dc81104e36ec1bbb92ea951402",
+    "agent_system/multi_turn_rollout/rollout_loop.py": "d467c2026f62bd547ee2247585ec40bea32746c855aee5f3d7e60aab5c9708f4",
+    "agent_system/multi_turn_rollout/utils.py": "114bea13319e41029195c3a8a07364a14b1d6a4e6e4322638b8af47b683e337c",
+    "es_opd/__init__.py": "a728154d6ab713535bf88e7e8a0ee7dd83780379661de0d49792ff47f45d661b",
+    "es_opd/actor.py": "90dac3cc0eca72c6eb6e837da787e337d2e3d96d1a4b27ff4b6537f0eea30e5d",
+    "es_opd/check_run.py": "1d61974015751d23dca78b83bb0e55d36b03a5e3386e812b33699a02bd496b14",
+    "es_opd/core.py": "976ceb10bd4fba43d5aab2fb17267f22aa9798d23e51793e88ac472e11bf75e7",
+    "es_opd/evaluation.py": "c1cedbc4548da0b5399f0841693319711a0d8fdd89aef60d5c55db0995a1627a",
+    "es_opd/launch.py": "62550c7671e9c8f0f0c15471718ce7cb59210cecfa7cf5485ea05392622f877d",
+    "es_opd/report.py": "aea98181cfa6750fa4034b23b1b5dd24fcde529c3360a108b7139d0785b88593",
+    "es_opd/teacher.py": "30034bc16ea69c4d25b69d021a9d7679b644767f699868463dd861a1dcbde2d9",
+    "es_opd/tests/test_core.py": "f8bf62c78bf5d8cd03219cbe82ca482c620d09264ce079ad817b2a429d33db8e",
+    "es_opd/tests/test_integration_cpu.py": "715cbb13f647836ead6aa479fc6eb970a78274743945741c2e02468a7f992793",
+    "es_opd/tests/test_run_checks.py": "1003fca6d96ca9e1aecaedd24d1182a846f974b8e4f3e0889f8e723befb517e5",
+    "es_opd/tests/test_v2.py": "8c8d94121455258d21ac3314d22890dcdf15724817829e04315bc0f53a8f4b20",
+    "es_opd/trainer.py": "58a6a4e267cf8e3ad45549ecaf88a524e1fc846549cce7b27dfdc234c1e7b248",
+    "es_opd/validation.py": "416d8cd6fde66059b11d4adecf8a52adbab11babeb68a8624c0cdd6051ce1cac",
+    "examples/es_opd/run.sh": "24bc39bc52791dca7178257c8ec770c444cbf8c369c8d2357cf94939f7134467",
+    "verl/trainer/config/es_opd.yaml": "53f1b07cfa60bac07decc92a4c61e593b8cefc822e1fdf8122750c19aa5a2ac3",
+    "verl/trainer/main_es_opd.py": "e2222210c9b6aab8b9456683521239272b24caef9de91aca1b23e7dfefdd4dc1",
+    "verl/trainer/main_sdar.py": "28d15eb28ecd13afb926b0ba0b8888d4e0f55c07365a161d77b62092ce4944cd",
+    "verl/trainer/ppo/skillsd_ray_trainer.py": "536da308152c113858dee62ba816a5ac99fd4656956036fa8854faeeca8a051d",
+    "verl/workers/actor/dp_actor.py": "f6578bc949e465ff02fddf5931e143a25bddb68063461feb4049922447230a31",
+    "verl/workers/fsdp_workers.py": "92de577592142b22ca224286ed82fdb43d1489b65d1fbb0f4d030c3c0ceb390c"
+  }
+}

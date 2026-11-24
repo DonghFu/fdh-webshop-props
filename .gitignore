@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.secrets/
+*.safetensors
+*.parquet
+*.pt
+*.pth
+*.ckpt
+datasets/
+models/
+verl-agent-linux-64.tar.zst.part*
+AgentRLOPD/outputs/

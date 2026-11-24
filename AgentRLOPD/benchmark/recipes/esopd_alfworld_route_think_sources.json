@@ -1,0 +1,14 @@
+{
+  "4b": {
+    "run": "/gemini/space/sqs1/AgentRLOPD/checkpoints/esopd_alfworld_4b_route_think_s0_20261011_140119",
+    "snapshot": "analysis/training_refresh_20261103_115708.json.gz",
+    "config": "esopd_alfworld_4b_route_think.yaml",
+    "sha256": "628e9bc4ef83c556efa60a24333270a5a752754e7a168ccd4282e41349791299"
+  },
+  "8b": {
+    "run": "/gemini/space/sqs1/AgentRLOPD/checkpoints/esopd_alfworld_8b_route_think_s0_20261011_140119",
+    "snapshot": "analysis/training_refresh_20261103_115708.json.gz",
+    "config": "esopd_alfworld_8b_route_think.yaml",
+    "sha256": "cb14943bd5da821eaa05ef11f4ca093182419499d43e235a728f7f5010e23459"
+  }
+}

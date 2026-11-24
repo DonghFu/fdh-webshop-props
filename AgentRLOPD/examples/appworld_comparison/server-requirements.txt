@@ -1,0 +1,5 @@
+# Only install in the independent Python 3.12 CPU environment.
+appworld==0.1.3.post1
+ipython==8.26.0
+pendulum==3.0.0
+polyfactory==2.16.2
