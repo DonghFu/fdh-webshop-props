@@ -9,7 +9,7 @@ __pycache__/
 *.pt
 *.pth
 *.ckpt
-datasets/
-models/
+/datasets/
+/models/
 verl-agent-linux-64.tar.zst.part*
 AgentRLOPD/outputs/
