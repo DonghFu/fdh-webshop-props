@@ -600,8 +600,15 @@ class ActorRolloutRefWorker(Worker):
 
     @register(dispatch_mode=Dispatch.DP_COMPUTE_PROTO)
     def update_actor(self, data: DataProto):
-        # Support all hardwares
-        data = data.to(get_torch_device().current_device())
+        prefetch = (
+            self.config.actor.get("prefetch_minibatches", False)
+            and device_name == "cuda"
+            and self.ulysses_sequence_parallel_size == 1
+            and "multi_modal_inputs" not in data.non_tensor_batch
+            and data.batch["input_ids"].device.type == "cpu"
+        )
+        if not prefetch:
+            data = data.to(get_torch_device().current_device())
 
         assert self._is_actor
         if self._is_offload_param:
@@ -613,7 +620,16 @@ class ActorRolloutRefWorker(Worker):
             data = self.ulysses_sharding_manager.preprocess_data(data=data)
             # perform training
             with Timer(name="update_policy", logger=None) as timer:
-                metrics = self.actor.update_policy(data=data)
+                if prefetch:
+                    torch.cuda.reset_peak_memory_stats()
+                    metrics = self.actor.update_policy(data=data, prefetch_minibatches=True)
+                    peak = torch.tensor(torch.cuda.max_memory_allocated(), dtype=torch.int64, device="cuda")
+                    torch.distributed.all_reduce(peak, op=torch.distributed.ReduceOp.MAX)
+                    metrics["actor/update_peak_allocated_gib_max_rank"] = peak.item() / (1024**3)
+                    input_bytes = sum(t.numel() * t.element_size() for t in data.batch.values())
+                    metrics["actor/input_payload_mib_per_rank"] = input_bytes / (1024**2)
+                else:
+                    metrics = self.actor.update_policy(data=data)
             delta_time = timer.last
             global_num_tokens = data.meta_info["global_token_num"]
             estimated_flops, promised_flops = self.flops_counter.estimate_flops(global_num_tokens, delta_time)

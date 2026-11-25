@@ -8,6 +8,9 @@ import threading
 DEFAULT_KEY_FILE = '/gemini/space/fdh/.secrets/deepseek_api_key'
 
 
+class RejectedSkillTask(RuntimeError):
+    """The provider rejected this task's skill request with HTTP 400."""
+
 class DeepSeekBackend:
     def __init__(self, output, model='deepseek-v4-flash-0731', key_file=DEFAULT_KEY_FILE, client=None, environment='ALFWorld'):
         if client is None:
@@ -55,18 +58,24 @@ class DeepSeekBackend:
                 status = getattr(e,'status_code',None)
                 self.log({'event':'api_error','requested_model':self.model,'error_type':type(e).__name__,
                           'status_code':status,'duration_seconds':time.monotonic()-started})
+                if status == 400:
+                    raise RejectedSkillTask('DeepSeek rejected the task (HTTP 400)') from None
                 raise RuntimeError(f'DeepSeek teacher request failed ({type(e).__name__}, HTTP {status}); no local-teacher fallback') from None
-            choice = response.choices[0]
-            raw = choice.message.content or ''
+            choice = next(iter(response.choices or ()), None)
+            raw = (choice.message.content or '') if choice and choice.message else ''
+            finish = choice.finish_reason if choice else None
             self.log({'event':'completion','attempt':attempt,'requested_model':self.model,
                 'response_model':response.model,'response_id':response.id,
-                'prompt':text,'raw_output':raw,'finish_reason':choice.finish_reason,
+                'prompt':text,'raw_output':raw,'finish_reason':finish,
                 'usage':response.usage.model_dump() if response.usage else None,
                 'duration_seconds':time.monotonic()-started})
             try:
                 obj = json.loads(raw)
             except json.JSONDecodeError:
                 obj = None
-            if isinstance(obj,dict) and choice.finish_reason == 'stop':
+            if isinstance(obj,dict) and finish == 'stop':
                 return obj,raw
+            self.log({'event':'invalid_skill_json','attempt':attempt,'finish_reason':finish})
+            if attempt < 3:
+                time.sleep(attempt)
         raise RuntimeError('DeepSeek returned empty, truncated or invalid JSON in three attempts')

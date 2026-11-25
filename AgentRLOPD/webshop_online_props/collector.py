@@ -122,7 +122,17 @@ class OnlineCollector(TrajectoryCollector):
             return super().multi_turn_loop(gen_batch, actor_rollout_wg, envs, is_train=False)
         if self.pool is None:
             vector = envs.envs
-            self.pool = WebshopTaskPool(self.config, vector.goal_idxs, vector._env_kwargs)
+            games = tuple(vector.goal_idxs)
+            excluded = set(self.settings.get("excluded_task_ids", ()))
+            if not excluded.issubset(games):
+                raise RuntimeError("Excluded task IDs are absent from the original training pool")
+            for index, expected in enumerate(self.settings.get("resume_task_draws", ()), 1):
+                replay = self.task_rng.choice(games, size=len(expected), replace=False).tolist()
+                if replay != list(expected):
+                    raise RuntimeError(f"WebShop sampling RNG does not match archived training step {index}")
+            games = tuple(game for game in games if game not in excluded)
+            print(f"WebShop sampler: {len(games)} tasks, {len(excluded)} excluded", flush=True)
+            self.pool = WebshopTaskPool(self.config, games, vector._env_kwargs)
             self.parallel = ParallelEnvironments(self.pool, int(self.settings.env_workers))
         self.sampling_times = dict.fromkeys(("environment_init_s", "environment_step_s", "model_generation_s"), 0.)
         from .skills import collect_online

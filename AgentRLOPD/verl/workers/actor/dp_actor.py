@@ -50,6 +50,47 @@ logger = logging.getLogger(__file__)
 logger.setLevel(os.getenv("VERL_LOGGING_LEVEL", "WARN"))
 
 
+def _prefetch_cuda_minibatches(batches):
+    """Stage flat CPU TensorDict minibatches in two reusable CUDA buffers."""
+    if not batches:
+        return
+
+    from tensordict import TensorDict
+
+    device = torch.device("cuda", torch.cuda.current_device())
+    compute = torch.cuda.current_stream(device)
+    copies = torch.cuda.Stream(device=device)
+    first = batches[0]
+    slots = []
+    with torch.cuda.stream(copies):
+        for _ in range(min(2, len(batches))):
+            tensors = {key: torch.empty_like(value, device=device) for key, value in first.items()}
+            for tensor in tensors.values():
+                tensor.record_stream(compute)
+            slots.append(TensorDict(tensors, batch_size=first.batch_size, device=device))
+    ready = [torch.cuda.Event() for _ in slots]
+    consumed = [torch.cuda.Event() for _ in slots]
+
+    def stage(index):
+        slot = index % len(slots)
+        host = batches[index]
+        with torch.cuda.stream(copies):
+            if index >= len(slots):
+                copies.wait_event(consumed[slot])
+            for key, tensor in host.items():
+                slots[slot][key][:len(host)].copy_(tensor.pin_memory(), non_blocking=True)
+            ready[slot].record(copies)
+
+    stage(0)
+    for index, host in enumerate(batches):
+        slot = index % len(slots)
+        if index + 1 < len(batches):
+            stage(index + 1)
+        compute.wait_event(ready[slot])
+        yield slots[slot][:len(host)]
+        consumed[slot].record(compute)
+
+
 class DataParallelPPOActor(BasePPOActor):
     def __init__(self, config, actor_module: nn.Module, actor_optimizer: torch.optim.Optimizer = None):
         """When optimizer is None, it is Reference Policy"""
@@ -329,7 +370,7 @@ class DataParallelPPOActor(BasePPOActor):
         return log_probs, entropys
 
     @GPUMemoryLogger(role="dp actor", logger=logger)
-    def update_policy(self, data: DataProto):
+    def update_policy(self, data: DataProto, prefetch_minibatches=False):
         # make sure we are in training mode
         self.actor_module.train()
 
@@ -372,8 +413,12 @@ class DataParallelPPOActor(BasePPOActor):
             dataloader = batch.split(self.config.ppo_mini_batch_size)
 
         metrics = {}
+        if prefetch_minibatches:
+            minibatch_bytes = sum(t.numel() * t.element_size() for t in dataloader[0].values())
+            metrics["actor/prefetch_buffer_mib"] = min(2, len(dataloader)) * minibatch_bytes / (1024**2)
         for epoch in range(self.config.ppo_epochs):
-            for batch_idx, data in enumerate(dataloader):
+            batches = _prefetch_cuda_minibatches(dataloader) if prefetch_minibatches else dataloader
+            for batch_idx, data in enumerate(batches):
                 # split batch into micro_batches
                 mini_batch = data
                 if has_multi_modal_inputs:

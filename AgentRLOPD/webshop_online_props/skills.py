@@ -9,6 +9,7 @@ from verl import DataProto
 from verl.utils.dataset.rl_dataset import collate_fn
 
 from .metadata import normalize_metadata
+from .deepseek import RejectedSkillTask
 
 ROLLOUTS_PER_ARM = 4
 SKILL_SLOTS = 6
@@ -34,8 +35,9 @@ def synthesize(backend, tokenizer, budget, episodes):
         'Each rule should be concise and the entire list should fit under 250 tokens.\n'
         + json.dumps({'task': episodes[0]['task'], 'base_trajectories': evidence}, ensure_ascii=False)
     )
-    for _ in range(3):
-        obj, _ = backend.structured(prompt, max_tokens=512)
+    for attempt in range(3):
+        request = prompt if attempt == 0 else prompt + '\nUse exactly six shorter, distinct rules in a JSON skills array.'
+        obj, _ = backend.structured(request, max_tokens=512)
         rules = obj.get('skills')
         if not isinstance(rules, list) or len(rules) != SKILL_SLOTS or not all(
             isinstance(rule, str) and rule.strip() for rule in rules
@@ -70,43 +72,77 @@ def collect_online(collector, gen_batch, rollout_worker):
     task_count = len(gen_batch)
     if task_count != int(collector.config.data.train_batch_size):
         raise ValueError(f'Online WebShop PROPS received unexpected task count {task_count}')
-    task_ids = collector.task_rng.choice(collector.pool.games, size=task_count, replace=False)
+    root = Path(collector.config.trainer.default_local_dir)
+    exclusion_path = root.parent / 'excluded_train_tasks.json'
+    exclusions = json.loads(exclusion_path.read_text()) if exclusion_path.exists() else {'task_ids': []}
+    excluded = set(exclusions['task_ids']) | set(cfg.get('excluded_task_ids', ()))
+    available = [task for task in collector.pool.games if task not in excluded]
+    task_ids = collector.task_rng.choice(available, size=task_count, replace=False).tolist()
     task_names = [f'i{step:04d}_t{j:02d}' for j in range(task_count)]
     collector.cursor += task_count
-    root = Path(collector.config.trainer.default_local_dir)
     rollouts = root/'props_rollouts'/f'iteration_{step:04d}'
     skills = root/'props'/'online_skills'/f'iteration_{step:04d}'
-    expanded = gen_batch.repeat(repeat_times=ROLLOUTS_PER_ARM, interleave=True)
+    all_slots = list(range(task_count))
 
-    def sample(arm, hints):
+    def sample(arm, hints, indices):
         specs = []
-        for i, (task_id, name, hint) in enumerate(zip(task_ids, task_names, hints, strict=True)):
+        for i, hint in zip(indices, hints, strict=True):
+            task_id, name = task_ids[i], task_names[i]
             for lane in range(ROLLOUTS_PER_ARM):
                 specs.append(dict(game=int(task_id), prefix=[], branch=arm, hint=hint,
                                   fork_id=name, id=f'{name}_{arm}_{lane}', slot=len(specs),
                                   worker_seed=int(collector.config.env.seed) + i))
+        expanded = gen_batch[indices].repeat(repeat_times=ROLLOUTS_PER_ARM, interleave=True)
         episodes = collector.run_batch(expanded, specs, rollout_worker)
         for episode in episodes:
             collector.save(rollouts/episode['fork_id']/(episode['id']+'.json'),
                            {k: v for k, v in episode.items() if k != 'rows'})
         return [episodes[i:i+ROLLOUTS_PER_ARM] for i in range(0,len(episodes),ROLLOUTS_PER_ARM)]
 
-    base = sample('base', [''] * task_count)
-    collector.save(root/'sampling_progress.json', {
-        'global_step': step, 'phase': 'skill_synthesis', 'tasks': task_count, 'updated_unix': time.time(),
-    })
+    base = sample('base', [''] * task_count, all_slots)
+    hints = [''] * task_count
+    pending = all_slots
+    rejected_count = 0
     started = time.perf_counter()
     with ThreadPoolExecutor(max_workers=int(cfg.api_workers)) as executor:
-        futures = [executor.submit(synthesize, collector.trainer.skill_backend,
-                                  collector.tokenizer, int(cfg.max_hint_tokens), group) for group in base]
-        synthesized = []
-        for task_id, name, future in zip(task_ids, task_names, futures, strict=True):
-            slots, hint = future.result()
-            collector.save(skills/(name+'.json'), {'step': step, 'task_id': int(task_id), 'skills': slots})
-            synthesized.append((slots, hint))
+        while pending:
+            collector.save(root/'sampling_progress.json', {
+                'global_step': step, 'phase': 'skill_synthesis', 'tasks': len(pending),
+                'rejected_tasks': rejected_count, 'updated_unix': time.time(),
+            })
+            futures = {i: executor.submit(synthesize, collector.trainer.skill_backend,
+                         collector.tokenizer, int(cfg.max_hint_tokens), base[i]) for i in pending}
+            rejected = []
+            for i, future in futures.items():
+                name, task_id = task_names[i], task_ids[i]
+                try:
+                    rules, hints[i] = future.result()
+                except RejectedSkillTask:
+                    excluded.add(task_id)
+                    rejected.append(i)
+                    rejected_count += 1
+                    exclusions['task_ids'] = sorted(excluded)
+                    exclusions.setdefault('api_400', []).append({'step': step, 'task_id': task_id})
+                    collector.save(exclusion_path, exclusions)
+                    archive = root/'rejected_rollouts'/f'iteration_{step:04d}'
+                    archive.mkdir(parents=True, exist_ok=True)
+                    (rollouts/name).rename(archive/f'{name}_task{task_id}')
+                    print(f'WebShop step {step}: excluded task {task_id} after DeepSeek HTTP 400', flush=True)
+                else:
+                    collector.save(skills/(name+'.json'), {'step': step, 'task_id': task_id, 'skills': rules})
+            pending = rejected
+            if pending:
+                unavailable = excluded | set(task_ids)
+                candidates = [task for task in available if task not in unavailable]
+                if len(candidates) < len(pending):
+                    raise RuntimeError('Insufficient remaining WebShop tasks for replacement')
+                replacements = collector.task_rng.choice(candidates, size=len(pending), replace=False).tolist()
+                for i, task_id in zip(pending, replacements, strict=True):
+                    task_ids[i] = task_id
+                for i, group in zip(pending, sample('base', ['']*len(pending), pending), strict=True):
+                    base[i] = group
     synthesis_seconds = time.perf_counter()-started
-    hints = [hint for _, hint in synthesized]
-    guided = sample('guided', hints)
+    guided = sample('guided', hints, all_slots)
 
     rows = []
     success_counts = []
@@ -149,7 +185,8 @@ def collect_online(collector, gen_batch, rollout_worker):
         'guided_success_rate':float(counts[:,1].mean()/ROLLOUTS_PER_ARM),
         'mean_success_gain':float((counts[:,1]-counts[:,0]).mean()/ROLLOUTS_PER_ARM),
         'skill_files':task_count, 'skill_synthesis_seconds':synthesis_seconds,
-        'skill_rules_mean':float(np.mean([sum(rule is not None for rule in slots) for slots,_ in synthesized])),
+        'skill_rules_mean':float(np.mean([SKILL_SLOTS for _ in hints])),
+        'api_400_replacements':rejected_count,
         'empty_skill_rate':sum(not hint for hint in hints)/task_count,
         'positive_gain_tasks':sum(gate>0 and b<g for (b,g),gate in zip(success_counts,gates,strict=True)),
         'tie_opsd_tasks':sum(gate>0 and b==g for (b,g),gate in zip(success_counts,gates,strict=True)),
