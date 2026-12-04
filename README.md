@@ -2,6 +2,8 @@
 
 这是 1635 上 `/gemini/space/fdh` 的项目快照。当前实验将 Qwen3-1.7B 接入 WebShop 在线 skill PROPS 训练。1635 正式续训使用的 teacher 优化、四卡对照结果和启动命令见[四卡优化版](experiments/webshop_memory_v1/README.md)。
 
+[WebShop PROPS Top-16 门控与 Beta 后验权重](experiments/webshop_gain_gate_top16/)收录固定正增益门控和 Beta 增益加权两版的实现、启动入口和评测配置。
+
 ## 目录
 
 | 目录 | 用途 |
