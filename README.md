@@ -4,6 +4,8 @@
 
 [WebShop PROPS Top-16 门控与 Beta 后验权重](experiments/webshop_gain_gate_top16/)收录固定正增益门控和 Beta 增益加权两版的实现、启动入口和评测配置。
 
+[WebShop PROPS 动作块 OPSD 实验配置](experiments/props_webshop_gain_gate_action_only_1p7b_20261207_154248_1642/)收录 Qwen3-1.7B 正增益门控实验的生效参数和固定评测题单。
+
 ## 目录
 
 | 目录 | 用途 |

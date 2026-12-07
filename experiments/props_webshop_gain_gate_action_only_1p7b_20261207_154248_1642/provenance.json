@@ -1,0 +1,22 @@
+{
+  "experiment": "WebShop PROPS · 正增益二值门控 · 动作块 OPSD · Qwen3-1.7B",
+  "source_attempt": {
+    "number": 2,
+    "config_file": "recovery/try_02/resolved.yaml",
+    "config_sha256": "95ac413d6be7cde0d83e6bdbb4efc30e26024a158d7764456132601dcd647b1f"
+  },
+  "published_config_sha256": "ad1e03f21dba767b506f21c291ab2622cfdb879203f41ce95c97e79e534dfe62",
+  "source_snapshot_sha256": "97c3604897ad8f8d92ee51295a3b2ae429d83f71c91593b1d22c4a5a315b173e",
+  "model": {
+    "name": "Qwen3-1.7B",
+    "revision": "sha256:fc53667acf6bcbf0e03bae9acbb80e612fff59c8daf75875622df084f682ef4b"
+  },
+  "data": {
+    "name": "WebShop-1K",
+    "revision": "sha256:80a91da839a21e1add1ef38320322fad70dc3a7541ea7dcc7e15f0ae4aac8e09",
+    "split": "6408 train / 128 selection / 372 test",
+    "goal_fingerprint": "aa7f561d5f4c7da1ea0b95b8d3023c80b660dd3f4bfeef5f4e7cb3e221b7fc73"
+  },
+  "eval_panel_sha256": "32425acc5cf1b87f707a9810b022361e6b84e6d44a56ed16fe8de9290520fc37",
+  "test372_tasks_sha256": "d0f8f20ffcd9754920d3f8d01b1c270ab064f32476adf3cbec9496bb159cd2b1"
+}
